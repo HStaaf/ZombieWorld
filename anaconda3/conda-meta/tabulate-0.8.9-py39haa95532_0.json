@@ -1,0 +1,47 @@
+{
+  "build": "py39haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.9,<3.10.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\tabulate-0.8.9-py39haa95532_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/__pycache__/tabulate.cpython-39.pyc",
+    "Lib/site-packages/tabulate-0.8.9-py3.9.egg-info/PKG-INFO",
+    "Lib/site-packages/tabulate-0.8.9-py3.9.egg-info/SOURCES.txt",
+    "Lib/site-packages/tabulate-0.8.9-py3.9.egg-info/dependency_links.txt",
+    "Lib/site-packages/tabulate-0.8.9-py3.9.egg-info/entry_points.txt",
+    "Lib/site-packages/tabulate-0.8.9-py3.9.egg-info/requires.txt",
+    "Lib/site-packages/tabulate-0.8.9-py3.9.egg-info/top_level.txt",
+    "Lib/site-packages/tabulate.py",
+    "Scripts/tabulate-script.py",
+    "Scripts/tabulate.exe"
+  ],
+  "fn": "tabulate-0.8.9-py39haa95532_0.conda",
+  "legacy_bz2_md5": "c9e0cb75f18613993a67c67c27d5dcb6",
+  "legacy_bz2_size": 59136,
+  "license": "MIT",
+  "license_family": "MIT",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\tabulate-0.8.9-py39haa95532_0",
+    "type": 1
+  },
+  "md5": "1c0fbad9f9e0afeef7d64c92a36441d1",
+  "name": "tabulate",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\tabulate-0.8.9-py39haa95532_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "tabulate==0.8.9=py39haa95532_0",
+  "sha256": "98397ec643eac42d880e6293794523ba016d9e2226f31431dc61a06b45ab62fa",
+  "size": 57906,
+  "subdir": "win-64",
+  "timestamp": 1614030028331,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/tabulate-0.8.9-py39haa95532_0.conda",
+  "version": "0.8.9"
+}

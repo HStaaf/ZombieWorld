@@ -1,0 +1,50 @@
+{
+  "build": "py39haa95532_7",
+  "build_number": 7,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "ipykernel",
+    "ipywidgets",
+    "jupyter_console",
+    "nbconvert",
+    "notebook",
+    "python >=3.9,<3.10.0a0",
+    "qtconsole"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\jupyter-1.0.0-py39haa95532_7",
+  "features": "",
+  "files": [
+    "Lib/site-packages/jupyter-1.0.0.dist-info/INSTALLER",
+    "Lib/site-packages/jupyter-1.0.0.dist-info/LICENSE",
+    "Lib/site-packages/jupyter-1.0.0.dist-info/METADATA",
+    "Lib/site-packages/jupyter-1.0.0.dist-info/RECORD",
+    "Lib/site-packages/jupyter-1.0.0.dist-info/REQUESTED",
+    "Lib/site-packages/jupyter-1.0.0.dist-info/WHEEL",
+    "Lib/site-packages/jupyter-1.0.0.dist-info/direct_url.json",
+    "Lib/site-packages/jupyter-1.0.0.dist-info/top_level.txt"
+  ],
+  "fn": "jupyter-1.0.0-py39haa95532_7.conda",
+  "legacy_bz2_md5": "3aa918fdaca4053c82730608df94084b",
+  "legacy_bz2_size": 8079,
+  "license": "BSD 3-Clause",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\jupyter-1.0.0-py39haa95532_7",
+    "type": 1
+  },
+  "md5": "69e8c3d1d1891c5854bf3cd474efe6c1",
+  "name": "jupyter",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\jupyter-1.0.0-py39haa95532_7.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "jupyter==1.0.0=py39haa95532_7",
+  "sha256": "ecba694dd0780b419144bd1745223a8e344caef71eef269483170a890ba9bbc5",
+  "size": 8142,
+  "subdir": "win-64",
+  "timestamp": 1607685326869,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/jupyter-1.0.0-py39haa95532_7.conda",
+  "version": "1.0.0"
+}

@@ -1,0 +1,49 @@
+{
+  "build": "py39hd77b12b_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.9,<3.10.0a0",
+    "vc >=14.1,<15.0a0",
+    "vs2015_runtime >=14.16.27012,<15.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\pyodbc-4.0.32-py39hd77b12b_1",
+  "features": "",
+  "files": [
+    "Lib/site-packages/pyodbc-4.0.32.dist-info/INSTALLER",
+    "Lib/site-packages/pyodbc-4.0.32.dist-info/LICENSE.txt",
+    "Lib/site-packages/pyodbc-4.0.32.dist-info/METADATA",
+    "Lib/site-packages/pyodbc-4.0.32.dist-info/RECORD",
+    "Lib/site-packages/pyodbc-4.0.32.dist-info/REQUESTED",
+    "Lib/site-packages/pyodbc-4.0.32.dist-info/WHEEL",
+    "Lib/site-packages/pyodbc-4.0.32.dist-info/direct_url.json",
+    "Lib/site-packages/pyodbc-4.0.32.dist-info/top_level.txt",
+    "Lib/site-packages/pyodbc.cp39-win_amd64.pyd",
+    "pyodbc.pyi"
+  ],
+  "fn": "pyodbc-4.0.32-py39hd77b12b_1.conda",
+  "legacy_bz2_md5": "7721a42b076ef7592da2a0e435d8c99c",
+  "legacy_bz2_size": 79409,
+  "license": "MIT",
+  "license_family": "MIT",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\pyodbc-4.0.32-py39hd77b12b_1",
+    "type": 1
+  },
+  "md5": "46aeb523d6d32b1245a9915ad61ab7bf",
+  "name": "pyodbc",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\pyodbc-4.0.32-py39hd77b12b_1.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "pyodbc==4.0.32=py39hd77b12b_1",
+  "sha256": "9f3074e8b3c2fadfd001d02403684f6701d46f52ee47e345d8c890e5f23b400e",
+  "size": 74378,
+  "subdir": "win-64",
+  "timestamp": 1647426221863,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/pyodbc-4.0.32-py39hd77b12b_1.conda",
+  "version": "4.0.32"
+}

@@ -1,0 +1,42 @@
+{
+  "build": "haa95532_796",
+  "build_number": 796,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "tbb 2021.*"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\dal-2021.5.0-haa95532_796",
+  "features": "",
+  "files": [
+    "Library/bin/onedal.1.dll",
+    "Library/bin/onedal_core.1.dll",
+    "Library/bin/onedal_dpc.1.dll",
+    "Library/bin/onedal_sequential.1.dll",
+    "Library/bin/onedal_thread.1.dll"
+  ],
+  "fn": "dal-2021.5.0-haa95532_796.conda",
+  "legacy_bz2_md5": "b8f4c5748044fc46691aecd5bef028cc",
+  "legacy_bz2_size": 52389175,
+  "license": "Intel Simplified Software License",
+  "license_family": "Proprietary",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\dal-2021.5.0-haa95532_796",
+    "type": 1
+  },
+  "md5": "95476290c98fe02bc1f593e2d0e95a81",
+  "name": "dal",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\dal-2021.5.0-haa95532_796.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "dal==2021.5.0=haa95532_796",
+  "sha256": "806a95c1b082813bd1f0f826b270c512f3ab0c5995b66b157851a8ba809db98f",
+  "size": 24290588,
+  "subdir": "win-64",
+  "timestamp": 1642705441030,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/dal-2021.5.0-haa95532_796.conda",
+  "version": "2021.5.0"
+}

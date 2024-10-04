@@ -1,0 +1,108 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "python >=3.3"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\python-fastjsonschema-2.15.1-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/fastjsonschema-2.15.1.dist-info/INSTALLER",
+    "Lib/site-packages/fastjsonschema-2.15.1.dist-info/LICENSE",
+    "Lib/site-packages/fastjsonschema-2.15.1.dist-info/METADATA",
+    "Lib/site-packages/fastjsonschema-2.15.1.dist-info/RECORD",
+    "Lib/site-packages/fastjsonschema-2.15.1.dist-info/REQUESTED",
+    "Lib/site-packages/fastjsonschema-2.15.1.dist-info/WHEEL",
+    "Lib/site-packages/fastjsonschema-2.15.1.dist-info/direct_url.json",
+    "Lib/site-packages/fastjsonschema-2.15.1.dist-info/top_level.txt",
+    "Lib/site-packages/fastjsonschema/__init__.py",
+    "Lib/site-packages/fastjsonschema/__main__.py",
+    "Lib/site-packages/fastjsonschema/draft04.py",
+    "Lib/site-packages/fastjsonschema/draft06.py",
+    "Lib/site-packages/fastjsonschema/draft07.py",
+    "Lib/site-packages/fastjsonschema/exceptions.py",
+    "Lib/site-packages/fastjsonschema/generator.py",
+    "Lib/site-packages/fastjsonschema/indent.py",
+    "Lib/site-packages/fastjsonschema/ref_resolver.py",
+    "Lib/site-packages/fastjsonschema/version.py",
+    "Lib/site-packages/fastjsonschema/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/fastjsonschema/__pycache__/__main__.cpython-39.pyc",
+    "Lib/site-packages/fastjsonschema/__pycache__/draft04.cpython-39.pyc",
+    "Lib/site-packages/fastjsonschema/__pycache__/draft06.cpython-39.pyc",
+    "Lib/site-packages/fastjsonschema/__pycache__/draft07.cpython-39.pyc",
+    "Lib/site-packages/fastjsonschema/__pycache__/exceptions.cpython-39.pyc",
+    "Lib/site-packages/fastjsonschema/__pycache__/generator.cpython-39.pyc",
+    "Lib/site-packages/fastjsonschema/__pycache__/indent.cpython-39.pyc",
+    "Lib/site-packages/fastjsonschema/__pycache__/ref_resolver.cpython-39.pyc",
+    "Lib/site-packages/fastjsonschema/__pycache__/version.cpython-39.pyc"
+  ],
+  "fn": "python-fastjsonschema-2.15.1-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "dd7a6954bcfe644d0bfe769f9b328485",
+  "legacy_bz2_size": 27730,
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\python-fastjsonschema-2.15.1-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "ad1b2f7b33a45d0d68979ca2ad84b6a9",
+  "name": "python-fastjsonschema",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\python-fastjsonschema-2.15.1-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/fastjsonschema/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fastjsonschema/__pycache__/__main__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fastjsonschema/__pycache__/draft04.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fastjsonschema/__pycache__/draft06.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fastjsonschema/__pycache__/draft07.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fastjsonschema/__pycache__/exceptions.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fastjsonschema/__pycache__/generator.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fastjsonschema/__pycache__/indent.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fastjsonschema/__pycache__/ref_resolver.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fastjsonschema/__pycache__/version.cpython-39.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "python-fastjsonschema==2.15.1=pyhd3eb1b0_0",
+  "sha256": "b723a1b02d5c8ba54b10003008930bf815f7ca4c9a01c283a05fe24b7fe0eb9b",
+  "size": 29356,
+  "subdir": "noarch",
+  "timestamp": 1620414899807,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/python-fastjsonschema-2.15.1-pyhd3eb1b0_0.conda",
+  "version": "2.15.1"
+}

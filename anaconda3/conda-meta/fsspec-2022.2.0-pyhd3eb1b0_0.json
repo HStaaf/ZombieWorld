@@ -1,0 +1,300 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "python >=3.7"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\fsspec-2022.2.0-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/fsspec-2022.2.0.dist-info/INSTALLER",
+    "Lib/site-packages/fsspec-2022.2.0.dist-info/LICENSE",
+    "Lib/site-packages/fsspec-2022.2.0.dist-info/METADATA",
+    "Lib/site-packages/fsspec-2022.2.0.dist-info/RECORD",
+    "Lib/site-packages/fsspec-2022.2.0.dist-info/REQUESTED",
+    "Lib/site-packages/fsspec-2022.2.0.dist-info/WHEEL",
+    "Lib/site-packages/fsspec-2022.2.0.dist-info/direct_url.json",
+    "Lib/site-packages/fsspec-2022.2.0.dist-info/top_level.txt",
+    "Lib/site-packages/fsspec/__init__.py",
+    "Lib/site-packages/fsspec/_version.py",
+    "Lib/site-packages/fsspec/archive.py",
+    "Lib/site-packages/fsspec/asyn.py",
+    "Lib/site-packages/fsspec/caching.py",
+    "Lib/site-packages/fsspec/callbacks.py",
+    "Lib/site-packages/fsspec/compression.py",
+    "Lib/site-packages/fsspec/config.py",
+    "Lib/site-packages/fsspec/conftest.py",
+    "Lib/site-packages/fsspec/core.py",
+    "Lib/site-packages/fsspec/dircache.py",
+    "Lib/site-packages/fsspec/exceptions.py",
+    "Lib/site-packages/fsspec/fuse.py",
+    "Lib/site-packages/fsspec/gui.py",
+    "Lib/site-packages/fsspec/implementations/__init__.py",
+    "Lib/site-packages/fsspec/implementations/arrow.py",
+    "Lib/site-packages/fsspec/implementations/cached.py",
+    "Lib/site-packages/fsspec/implementations/dask.py",
+    "Lib/site-packages/fsspec/implementations/dbfs.py",
+    "Lib/site-packages/fsspec/implementations/dirfs.py",
+    "Lib/site-packages/fsspec/implementations/dvc.py",
+    "Lib/site-packages/fsspec/implementations/ftp.py",
+    "Lib/site-packages/fsspec/implementations/git.py",
+    "Lib/site-packages/fsspec/implementations/github.py",
+    "Lib/site-packages/fsspec/implementations/hdfs.py",
+    "Lib/site-packages/fsspec/implementations/http.py",
+    "Lib/site-packages/fsspec/implementations/jupyter.py",
+    "Lib/site-packages/fsspec/implementations/libarchive.py",
+    "Lib/site-packages/fsspec/implementations/local.py",
+    "Lib/site-packages/fsspec/implementations/memory.py",
+    "Lib/site-packages/fsspec/implementations/reference.py",
+    "Lib/site-packages/fsspec/implementations/sftp.py",
+    "Lib/site-packages/fsspec/implementations/smb.py",
+    "Lib/site-packages/fsspec/implementations/tar.py",
+    "Lib/site-packages/fsspec/implementations/webhdfs.py",
+    "Lib/site-packages/fsspec/implementations/zip.py",
+    "Lib/site-packages/fsspec/mapping.py",
+    "Lib/site-packages/fsspec/parquet.py",
+    "Lib/site-packages/fsspec/registry.py",
+    "Lib/site-packages/fsspec/spec.py",
+    "Lib/site-packages/fsspec/transaction.py",
+    "Lib/site-packages/fsspec/utils.py",
+    "Lib/site-packages/fsspec/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/_version.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/archive.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/asyn.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/caching.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/callbacks.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/compression.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/config.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/conftest.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/core.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/dircache.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/exceptions.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/fuse.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/gui.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/arrow.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/cached.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/dask.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/dbfs.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/dirfs.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/dvc.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/ftp.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/git.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/github.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/hdfs.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/http.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/jupyter.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/libarchive.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/local.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/memory.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/reference.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/sftp.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/smb.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/tar.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/webhdfs.cpython-39.pyc",
+    "Lib/site-packages/fsspec/implementations/__pycache__/zip.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/mapping.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/parquet.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/registry.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/spec.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/transaction.cpython-39.pyc",
+    "Lib/site-packages/fsspec/__pycache__/utils.cpython-39.pyc"
+  ],
+  "fn": "fsspec-2022.2.0-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "abb07af60754d7ae577ed5f6dcc70672",
+  "legacy_bz2_size": 94015,
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\fsspec-2022.2.0-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "5de92e5d0e31225292eb084861da5fb2",
+  "name": "fsspec",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\fsspec-2022.2.0-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/_version.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/archive.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/asyn.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/caching.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/callbacks.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/compression.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/config.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/conftest.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/core.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/dircache.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/exceptions.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/fuse.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/gui.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/arrow.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/cached.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/dask.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/dbfs.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/dirfs.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/dvc.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/ftp.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/git.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/github.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/hdfs.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/http.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/jupyter.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/libarchive.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/local.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/memory.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/reference.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/sftp.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/smb.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/tar.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/webhdfs.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/implementations/__pycache__/zip.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/mapping.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/parquet.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/registry.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/spec.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/transaction.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/fsspec/__pycache__/utils.cpython-39.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "fsspec==2022.2.0=pyhd3eb1b0_0",
+  "sha256": "976a798a426c240b82a079fab12396249997b98584ee92ab39ac96137efd1f87",
+  "size": 100075,
+  "subdir": "noarch",
+  "timestamp": 1647268095379,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/fsspec-2022.2.0-pyhd3eb1b0_0.conda",
+  "version": "2022.2.0"
+}

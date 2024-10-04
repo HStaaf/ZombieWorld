@@ -1,0 +1,67 @@
+{
+  "build": "pyhd3eb1b0_2",
+  "build_number": 2,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "python >=3.6",
+    "traitlets"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\matplotlib-inline-0.1.2-pyhd3eb1b0_2",
+  "features": "",
+  "files": [
+    "Lib/site-packages/matplotlib_inline-0.1.2.dist-info/INSTALLER",
+    "Lib/site-packages/matplotlib_inline-0.1.2.dist-info/LICENSE",
+    "Lib/site-packages/matplotlib_inline-0.1.2.dist-info/METADATA",
+    "Lib/site-packages/matplotlib_inline-0.1.2.dist-info/RECORD",
+    "Lib/site-packages/matplotlib_inline-0.1.2.dist-info/REQUESTED",
+    "Lib/site-packages/matplotlib_inline-0.1.2.dist-info/WHEEL",
+    "Lib/site-packages/matplotlib_inline-0.1.2.dist-info/direct_url.json",
+    "Lib/site-packages/matplotlib_inline-0.1.2.dist-info/top_level.txt",
+    "Lib/site-packages/matplotlib_inline/__init__.py",
+    "Lib/site-packages/matplotlib_inline/backend_inline.py",
+    "Lib/site-packages/matplotlib_inline/config.py",
+    "Lib/site-packages/matplotlib_inline/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/matplotlib_inline/__pycache__/backend_inline.cpython-39.pyc",
+    "Lib/site-packages/matplotlib_inline/__pycache__/config.cpython-39.pyc"
+  ],
+  "fn": "matplotlib-inline-0.1.2-pyhd3eb1b0_2.conda",
+  "legacy_bz2_md5": "7f5b6c674f87de16cb9410d2f5ce7c93",
+  "legacy_bz2_size": 12421,
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\matplotlib-inline-0.1.2-pyhd3eb1b0_2",
+    "type": 1
+  },
+  "md5": "47e865f8b884de7c5d516349e83457a7",
+  "name": "matplotlib-inline",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\matplotlib-inline-0.1.2-pyhd3eb1b0_2.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/matplotlib_inline/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline/__pycache__/backend_inline.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline/__pycache__/config.cpython-39.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "matplotlib-inline==0.1.2=pyhd3eb1b0_2",
+  "sha256": "6c33d164f44eb4be2a1a303d426a6df297739458a557fa45906741552569df02",
+  "size": 12518,
+  "subdir": "noarch",
+  "timestamp": 1628242483948,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/matplotlib-inline-0.1.2-pyhd3eb1b0_2.conda",
+  "version": "0.1.2"
+}

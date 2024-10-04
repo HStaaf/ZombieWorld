@@ -1,0 +1,159 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "boto3",
+    "google-cloud-storage",
+    "python >=3.6",
+    "requests"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\smart_open-5.1.0-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/smart_open-5.1.0.dist-info/INSTALLER",
+    "Lib/site-packages/smart_open-5.1.0.dist-info/LICENSE",
+    "Lib/site-packages/smart_open-5.1.0.dist-info/METADATA",
+    "Lib/site-packages/smart_open-5.1.0.dist-info/RECORD",
+    "Lib/site-packages/smart_open-5.1.0.dist-info/REQUESTED",
+    "Lib/site-packages/smart_open-5.1.0.dist-info/WHEEL",
+    "Lib/site-packages/smart_open-5.1.0.dist-info/direct_url.json",
+    "Lib/site-packages/smart_open-5.1.0.dist-info/top_level.txt",
+    "Lib/site-packages/smart_open/__init__.py",
+    "Lib/site-packages/smart_open/azure.py",
+    "Lib/site-packages/smart_open/bytebuffer.py",
+    "Lib/site-packages/smart_open/compression.py",
+    "Lib/site-packages/smart_open/concurrency.py",
+    "Lib/site-packages/smart_open/constants.py",
+    "Lib/site-packages/smart_open/doctools.py",
+    "Lib/site-packages/smart_open/gcs.py",
+    "Lib/site-packages/smart_open/hdfs.py",
+    "Lib/site-packages/smart_open/http.py",
+    "Lib/site-packages/smart_open/local_file.py",
+    "Lib/site-packages/smart_open/s3.py",
+    "Lib/site-packages/smart_open/smart_open_lib.py",
+    "Lib/site-packages/smart_open/ssh.py",
+    "Lib/site-packages/smart_open/transport.py",
+    "Lib/site-packages/smart_open/utils.py",
+    "Lib/site-packages/smart_open/version.py",
+    "Lib/site-packages/smart_open/webhdfs.py",
+    "Lib/site-packages/smart_open/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/azure.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/bytebuffer.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/compression.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/concurrency.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/constants.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/doctools.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/gcs.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/hdfs.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/http.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/local_file.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/s3.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/smart_open_lib.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/ssh.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/transport.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/utils.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/version.cpython-39.pyc",
+    "Lib/site-packages/smart_open/__pycache__/webhdfs.cpython-39.pyc"
+  ],
+  "fn": "smart_open-5.1.0-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "a3e01d0dcb53950ccd4c9fa7c83c7421",
+  "legacy_bz2_size": 43514,
+  "license": "MIT",
+  "license_family": "MIT",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\smart_open-5.1.0-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "b11cca51c18c2437485f9d856033329a",
+  "name": "smart_open",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\smart_open-5.1.0-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/azure.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/bytebuffer.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/compression.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/concurrency.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/constants.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/doctools.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/gcs.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/hdfs.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/http.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/local_file.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/s3.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/smart_open_lib.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/ssh.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/transport.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/utils.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/version.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/smart_open/__pycache__/webhdfs.cpython-39.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "smart_open==5.1.0=pyhd3eb1b0_0",
+  "sha256": "c9faef8ac149c83ad61d5b127f2f7574b3452b78fc277772bf95cab3b5db2bb7",
+  "size": 44341,
+  "subdir": "noarch",
+  "timestamp": 1623928460718,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/smart_open-5.1.0-pyhd3eb1b0_0.conda",
+  "version": "5.1.0"
+}

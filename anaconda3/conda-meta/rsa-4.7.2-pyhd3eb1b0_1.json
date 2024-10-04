@@ -1,0 +1,176 @@
+{
+  "build": "pyhd3eb1b0_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "pyasn1 >=0.1.3",
+    "python"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\rsa-4.7.2-pyhd3eb1b0_1",
+  "features": "",
+  "files": [
+    "Lib/site-packages/rsa-4.7.2.dist-info/INSTALLER",
+    "Lib/site-packages/rsa-4.7.2.dist-info/LICENSE",
+    "Lib/site-packages/rsa-4.7.2.dist-info/METADATA",
+    "Lib/site-packages/rsa-4.7.2.dist-info/RECORD",
+    "Lib/site-packages/rsa-4.7.2.dist-info/REQUESTED",
+    "Lib/site-packages/rsa-4.7.2.dist-info/WHEEL",
+    "Lib/site-packages/rsa-4.7.2.dist-info/direct_url.json",
+    "Lib/site-packages/rsa-4.7.2.dist-info/entry_points.txt",
+    "Lib/site-packages/rsa-4.7.2.dist-info/top_level.txt",
+    "Lib/site-packages/rsa/__init__.py",
+    "Lib/site-packages/rsa/_compat.py",
+    "Lib/site-packages/rsa/asn1.py",
+    "Lib/site-packages/rsa/cli.py",
+    "Lib/site-packages/rsa/common.py",
+    "Lib/site-packages/rsa/core.py",
+    "Lib/site-packages/rsa/key.py",
+    "Lib/site-packages/rsa/parallel.py",
+    "Lib/site-packages/rsa/pem.py",
+    "Lib/site-packages/rsa/pkcs1.py",
+    "Lib/site-packages/rsa/pkcs1_v2.py",
+    "Lib/site-packages/rsa/prime.py",
+    "Lib/site-packages/rsa/randnum.py",
+    "Lib/site-packages/rsa/transform.py",
+    "Lib/site-packages/rsa/util.py",
+    "Lib/site-packages/rsa/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/rsa/__pycache__/_compat.cpython-39.pyc",
+    "Lib/site-packages/rsa/__pycache__/asn1.cpython-39.pyc",
+    "Lib/site-packages/rsa/__pycache__/cli.cpython-39.pyc",
+    "Lib/site-packages/rsa/__pycache__/common.cpython-39.pyc",
+    "Lib/site-packages/rsa/__pycache__/core.cpython-39.pyc",
+    "Lib/site-packages/rsa/__pycache__/key.cpython-39.pyc",
+    "Lib/site-packages/rsa/__pycache__/parallel.cpython-39.pyc",
+    "Lib/site-packages/rsa/__pycache__/pem.cpython-39.pyc",
+    "Lib/site-packages/rsa/__pycache__/pkcs1.cpython-39.pyc",
+    "Lib/site-packages/rsa/__pycache__/pkcs1_v2.cpython-39.pyc",
+    "Lib/site-packages/rsa/__pycache__/prime.cpython-39.pyc",
+    "Lib/site-packages/rsa/__pycache__/randnum.cpython-39.pyc",
+    "Lib/site-packages/rsa/__pycache__/transform.cpython-39.pyc",
+    "Lib/site-packages/rsa/__pycache__/util.cpython-39.pyc",
+    "Scripts/pyrsa-priv2pub-script.py",
+    "Scripts/pyrsa-keygen-script.py",
+    "Scripts/pyrsa-encrypt-script.py",
+    "Scripts/pyrsa-decrypt-script.py",
+    "Scripts/pyrsa-sign-script.py",
+    "Scripts/pyrsa-verify-script.py",
+    "Scripts/pyrsa-priv2pub.exe",
+    "Scripts/pyrsa-keygen.exe",
+    "Scripts/pyrsa-encrypt.exe",
+    "Scripts/pyrsa-decrypt.exe",
+    "Scripts/pyrsa-sign.exe",
+    "Scripts/pyrsa-verify.exe"
+  ],
+  "fn": "rsa-4.7.2-pyhd3eb1b0_1.conda",
+  "legacy_bz2_md5": "45f93f7851c1420317c50d8919ebe52c",
+  "legacy_bz2_size": 28505,
+  "license": "Apache-2.0",
+  "license_family": "APACHE",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\rsa-4.7.2-pyhd3eb1b0_1",
+    "type": 1
+  },
+  "md5": "4a7551a8d3da2725b6994751bad902f2",
+  "name": "rsa",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\rsa-4.7.2-pyhd3eb1b0_1.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/_compat.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/asn1.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/cli.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/common.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/core.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/key.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/parallel.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/pem.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/pkcs1.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/pkcs1_v2.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/prime.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/randnum.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/transform.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/rsa/__pycache__/util.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Scripts/pyrsa-priv2pub-script.py",
+        "path_type": "windows_python_entry_point_script"
+      },
+      {
+        "_path": "Scripts/pyrsa-keygen-script.py",
+        "path_type": "windows_python_entry_point_script"
+      },
+      {
+        "_path": "Scripts/pyrsa-encrypt-script.py",
+        "path_type": "windows_python_entry_point_script"
+      },
+      {
+        "_path": "Scripts/pyrsa-decrypt-script.py",
+        "path_type": "windows_python_entry_point_script"
+      },
+      {
+        "_path": "Scripts/pyrsa-sign-script.py",
+        "path_type": "windows_python_entry_point_script"
+      },
+      {
+        "_path": "Scripts/pyrsa-verify-script.py",
+        "path_type": "windows_python_entry_point_script"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "rsa==4.7.2=pyhd3eb1b0_1",
+  "sha256": "43c65a3509dbb376093566f29122fa9bb0574f42324e941baff064a978db9c9b",
+  "size": 28511,
+  "subdir": "noarch",
+  "timestamp": 1614366267903,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/rsa-4.7.2-pyhd3eb1b0_1.conda",
+  "version": "4.7.2"
+}

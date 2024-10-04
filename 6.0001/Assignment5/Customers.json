@@ -1,0 +1,17 @@
+{
+  "19911111": {
+    "record_id": 111111,
+    "customer": "Rafael",
+    "pnr": 19911111
+  },
+  "19860107": {
+    "record_id": 111112,
+    "customer": "Linnea",
+    "pnr": 19860107
+  },
+  "19911216": {
+    "record_id": 111113,
+    "customer": "Manuel",
+    "pnr": 19911216
+  }
+}

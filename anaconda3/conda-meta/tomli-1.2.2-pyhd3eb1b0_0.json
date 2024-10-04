@@ -1,0 +1,72 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "python >=3.6"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\tomli-1.2.2-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/tomli-1.2.2.dist-info/INSTALLER",
+    "Lib/site-packages/tomli-1.2.2.dist-info/LICENSE",
+    "Lib/site-packages/tomli-1.2.2.dist-info/METADATA",
+    "Lib/site-packages/tomli-1.2.2.dist-info/RECORD",
+    "Lib/site-packages/tomli-1.2.2.dist-info/REQUESTED",
+    "Lib/site-packages/tomli-1.2.2.dist-info/WHEEL",
+    "Lib/site-packages/tomli-1.2.2.dist-info/direct_url.json",
+    "Lib/site-packages/tomli/__init__.py",
+    "Lib/site-packages/tomli/_parser.py",
+    "Lib/site-packages/tomli/_re.py",
+    "Lib/site-packages/tomli/_types.py",
+    "Lib/site-packages/tomli/py.typed",
+    "Lib/site-packages/tomli/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/tomli/__pycache__/_parser.cpython-39.pyc",
+    "Lib/site-packages/tomli/__pycache__/_re.cpython-39.pyc",
+    "Lib/site-packages/tomli/__pycache__/_types.cpython-39.pyc"
+  ],
+  "fn": "tomli-1.2.2-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "f2b6366714fc11ff22e3284cdba18886",
+  "legacy_bz2_size": 17832,
+  "license": "MIT",
+  "license_family": "MIT",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\tomli-1.2.2-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "8fa7bbbcaeed916ec190614d21b7a9ce",
+  "name": "tomli",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\tomli-1.2.2-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/tomli/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/tomli/__pycache__/_parser.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/tomli/__pycache__/_re.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/tomli/__pycache__/_types.cpython-39.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "tomli==1.2.2=pyhd3eb1b0_0",
+  "sha256": "95faac010f1a5c281e8a085c2e389985ca339978624ab4e79d7639960feccb3f",
+  "size": 17632,
+  "subdir": "noarch",
+  "timestamp": 1637314281419,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/tomli-1.2.2-pyhd3eb1b0_0.conda",
+  "version": "1.2.2"
+}

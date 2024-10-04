@@ -1,0 +1,145 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "botocore >=1.12.36,<2.0a.0",
+    "python >=3.6"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\s3transfer-0.5.0-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/s3transfer-0.5.0.dist-info/INSTALLER",
+    "Lib/site-packages/s3transfer-0.5.0.dist-info/LICENSE.txt",
+    "Lib/site-packages/s3transfer-0.5.0.dist-info/METADATA",
+    "Lib/site-packages/s3transfer-0.5.0.dist-info/RECORD",
+    "Lib/site-packages/s3transfer-0.5.0.dist-info/REQUESTED",
+    "Lib/site-packages/s3transfer-0.5.0.dist-info/WHEEL",
+    "Lib/site-packages/s3transfer-0.5.0.dist-info/direct_url.json",
+    "Lib/site-packages/s3transfer-0.5.0.dist-info/top_level.txt",
+    "Lib/site-packages/s3transfer/__init__.py",
+    "Lib/site-packages/s3transfer/bandwidth.py",
+    "Lib/site-packages/s3transfer/compat.py",
+    "Lib/site-packages/s3transfer/constants.py",
+    "Lib/site-packages/s3transfer/copies.py",
+    "Lib/site-packages/s3transfer/crt.py",
+    "Lib/site-packages/s3transfer/delete.py",
+    "Lib/site-packages/s3transfer/download.py",
+    "Lib/site-packages/s3transfer/exceptions.py",
+    "Lib/site-packages/s3transfer/futures.py",
+    "Lib/site-packages/s3transfer/manager.py",
+    "Lib/site-packages/s3transfer/processpool.py",
+    "Lib/site-packages/s3transfer/subscribers.py",
+    "Lib/site-packages/s3transfer/tasks.py",
+    "Lib/site-packages/s3transfer/upload.py",
+    "Lib/site-packages/s3transfer/utils.py",
+    "Lib/site-packages/s3transfer/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/bandwidth.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/compat.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/constants.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/copies.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/crt.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/delete.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/download.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/exceptions.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/futures.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/manager.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/processpool.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/subscribers.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/tasks.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/upload.cpython-39.pyc",
+    "Lib/site-packages/s3transfer/__pycache__/utils.cpython-39.pyc"
+  ],
+  "fn": "s3transfer-0.5.0-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "a42eb7e9f7c83560f02b8ed25881ec2d",
+  "legacy_bz2_size": 56458,
+  "license": "Apache-2.0",
+  "license_family": "Apache",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\s3transfer-0.5.0-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "6e5b0d49537fe19e36b4771e590c9fe9",
+  "name": "s3transfer",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\s3transfer-0.5.0-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/bandwidth.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/compat.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/constants.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/copies.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/crt.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/delete.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/download.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/exceptions.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/futures.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/manager.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/processpool.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/subscribers.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/tasks.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/upload.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/s3transfer/__pycache__/utils.cpython-39.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "s3transfer==0.5.0=pyhd3eb1b0_0",
+  "sha256": "ab9d7f0598a39f78456e336b8164bdf96dca112de9b3f962995191fac7e946a3",
+  "size": 58070,
+  "subdir": "noarch",
+  "timestamp": 1626435202481,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/s3transfer-0.5.0-pyhd3eb1b0_0.conda",
+  "version": "0.5.0"
+}

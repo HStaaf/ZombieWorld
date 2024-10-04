@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
+  <metadata>
+    <id>RandomExtensions.dmanning23</id>
+    <version>4.0.0</version>
+    <title>RandomExtensions.dmanning23</title>
+    <authors>dmanning23</authors>
+    <owners>dmanning23</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <licenseUrl>https://github.com/dmanning23/RandomExtensions/blob/master/LICENSE.txt</licenseUrl>
+    <projectUrl>https://github.com/dmanning23/RandomExtensions</projectUrl>
+    <description>Several useful extension methods for the .Net Random class</description>
+    <copyright>Copyright 2016</copyright>
+    <tags>android, ios, windows universal, monogame, xamarin</tags>
+  </metadata>
+</package>

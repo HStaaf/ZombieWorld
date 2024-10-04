@@ -1,0 +1,143 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "jinja2 >=2.10",
+    "python >=3.7",
+    "sphinx >=1.8"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\numpydoc-1.2-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/numpydoc-1.2.dist-info/INSTALLER",
+    "Lib/site-packages/numpydoc-1.2.dist-info/LICENSE.txt",
+    "Lib/site-packages/numpydoc-1.2.dist-info/METADATA",
+    "Lib/site-packages/numpydoc-1.2.dist-info/RECORD",
+    "Lib/site-packages/numpydoc-1.2.dist-info/REQUESTED",
+    "Lib/site-packages/numpydoc-1.2.dist-info/WHEEL",
+    "Lib/site-packages/numpydoc-1.2.dist-info/direct_url.json",
+    "Lib/site-packages/numpydoc-1.2.dist-info/top_level.txt",
+    "Lib/site-packages/numpydoc/__init__.py",
+    "Lib/site-packages/numpydoc/__main__.py",
+    "Lib/site-packages/numpydoc/docscrape.py",
+    "Lib/site-packages/numpydoc/docscrape_sphinx.py",
+    "Lib/site-packages/numpydoc/numpydoc.py",
+    "Lib/site-packages/numpydoc/templates/numpydoc_docstring.rst",
+    "Lib/site-packages/numpydoc/tests/test_docscrape.py",
+    "Lib/site-packages/numpydoc/tests/test_full.py",
+    "Lib/site-packages/numpydoc/tests/test_main.py",
+    "Lib/site-packages/numpydoc/tests/test_numpydoc.py",
+    "Lib/site-packages/numpydoc/tests/test_validate.py",
+    "Lib/site-packages/numpydoc/tests/test_xref.py",
+    "Lib/site-packages/numpydoc/tests/tinybuild/Makefile",
+    "Lib/site-packages/numpydoc/tests/tinybuild/conf.py",
+    "Lib/site-packages/numpydoc/tests/tinybuild/index.rst",
+    "Lib/site-packages/numpydoc/tests/tinybuild/numpydoc_test_module.py",
+    "Lib/site-packages/numpydoc/validate.py",
+    "Lib/site-packages/numpydoc/xref.py",
+    "Lib/site-packages/numpydoc/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/numpydoc/__pycache__/__main__.cpython-39.pyc",
+    "Lib/site-packages/numpydoc/__pycache__/docscrape.cpython-39.pyc",
+    "Lib/site-packages/numpydoc/__pycache__/docscrape_sphinx.cpython-39.pyc",
+    "Lib/site-packages/numpydoc/__pycache__/numpydoc.cpython-39.pyc",
+    "Lib/site-packages/numpydoc/tests/__pycache__/test_docscrape.cpython-39.pyc",
+    "Lib/site-packages/numpydoc/tests/__pycache__/test_full.cpython-39.pyc",
+    "Lib/site-packages/numpydoc/tests/__pycache__/test_main.cpython-39.pyc",
+    "Lib/site-packages/numpydoc/tests/__pycache__/test_numpydoc.cpython-39.pyc",
+    "Lib/site-packages/numpydoc/tests/__pycache__/test_validate.cpython-39.pyc",
+    "Lib/site-packages/numpydoc/tests/__pycache__/test_xref.cpython-39.pyc",
+    "Lib/site-packages/numpydoc/tests/tinybuild/__pycache__/conf.cpython-39.pyc",
+    "Lib/site-packages/numpydoc/tests/tinybuild/__pycache__/numpydoc_test_module.cpython-39.pyc",
+    "Lib/site-packages/numpydoc/__pycache__/validate.cpython-39.pyc",
+    "Lib/site-packages/numpydoc/__pycache__/xref.cpython-39.pyc"
+  ],
+  "fn": "numpydoc-1.2-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "746432d79a875a5f69566060e38a10aa",
+  "legacy_bz2_size": 45658,
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\numpydoc-1.2-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "1b3c8bc1a189235484fbfcfb127bff7f",
+  "name": "numpydoc",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\numpydoc-1.2-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/numpydoc/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/numpydoc/__pycache__/__main__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/numpydoc/__pycache__/docscrape.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/numpydoc/__pycache__/docscrape_sphinx.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/numpydoc/__pycache__/numpydoc.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/numpydoc/tests/__pycache__/test_docscrape.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/numpydoc/tests/__pycache__/test_full.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/numpydoc/tests/__pycache__/test_main.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/numpydoc/tests/__pycache__/test_numpydoc.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/numpydoc/tests/__pycache__/test_validate.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/numpydoc/tests/__pycache__/test_xref.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/numpydoc/tests/tinybuild/__pycache__/conf.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/numpydoc/tests/tinybuild/__pycache__/numpydoc_test_module.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/numpydoc/__pycache__/validate.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/numpydoc/__pycache__/xref.cpython-39.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "numpydoc==1.2=pyhd3eb1b0_0",
+  "sha256": "9a994fc7ab1d3eb3024e358b9c3a45b61c6907dd8f59108a4a785137512277ad",
+  "size": 45806,
+  "subdir": "noarch",
+  "timestamp": 1643788574595,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/numpydoc-1.2-pyhd3eb1b0_0.conda",
+  "version": "1.2"
+}

@@ -1,0 +1,59 @@
+{
+  "build": "py39haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "param >=1.7.0",
+    "python >=3.9,<3.10.0a0",
+    "pyyaml",
+    "requests"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\pyct-0.4.6-py39haa95532_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/pyct-0.4.6.dist-info/INSTALLER",
+    "Lib/site-packages/pyct-0.4.6.dist-info/LICENSE.txt",
+    "Lib/site-packages/pyct-0.4.6.dist-info/METADATA",
+    "Lib/site-packages/pyct-0.4.6.dist-info/RECORD",
+    "Lib/site-packages/pyct-0.4.6.dist-info/REQUESTED",
+    "Lib/site-packages/pyct-0.4.6.dist-info/WHEEL",
+    "Lib/site-packages/pyct-0.4.6.dist-info/direct_url.json",
+    "Lib/site-packages/pyct-0.4.6.dist-info/top_level.txt",
+    "Lib/site-packages/pyct/.version",
+    "Lib/site-packages/pyct/__init__.py",
+    "Lib/site-packages/pyct/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/pyct/__pycache__/build.cpython-39.pyc",
+    "Lib/site-packages/pyct/__pycache__/cmd.cpython-39.pyc",
+    "Lib/site-packages/pyct/build.py",
+    "Lib/site-packages/pyct/cmd.py",
+    "Lib/site-packages/pyct/tests/__init__.py",
+    "Lib/site-packages/pyct/tests/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/pyct/tests/__pycache__/test_cmd.cpython-39.pyc",
+    "Lib/site-packages/pyct/tests/test_cmd.py"
+  ],
+  "fn": "pyct-0.4.6-py39haa95532_0.conda",
+  "legacy_bz2_md5": "3134e93980cc53d8d28af18fb4feca1f",
+  "legacy_bz2_size": 24830,
+  "license": "BSD 3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\pyct-0.4.6-py39haa95532_0",
+    "type": 1
+  },
+  "md5": "be3d93e3636a3876a44a5046ed07297c",
+  "name": "pyct",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\pyct-0.4.6-py39haa95532_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "pyct==0.4.6=py39haa95532_0",
+  "sha256": "31726ed9e0b5d619c2ad9c8891ab4b42c7b21622468577ac36c9f720084abc25",
+  "size": 24540,
+  "subdir": "win-64",
+  "timestamp": 1613411823352,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/pyct-0.4.6-py39haa95532_0.conda",
+  "version": "0.4.6"
+}

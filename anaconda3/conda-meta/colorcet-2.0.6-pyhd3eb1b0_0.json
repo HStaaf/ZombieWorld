@@ -1,0 +1,126 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "param >=1.7.0",
+    "pyct >=0.4.4",
+    "python >=2.7"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\colorcet-2.0.6-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Scripts/colorcet",
+    "Lib/site-packages/colorcet-2.0.6.dist-info/INSTALLER",
+    "Lib/site-packages/colorcet-2.0.6.dist-info/LICENSE.txt",
+    "Lib/site-packages/colorcet-2.0.6.dist-info/METADATA",
+    "Lib/site-packages/colorcet-2.0.6.dist-info/RECORD",
+    "Lib/site-packages/colorcet-2.0.6.dist-info/REQUESTED",
+    "Lib/site-packages/colorcet-2.0.6.dist-info/WHEEL",
+    "Lib/site-packages/colorcet-2.0.6.dist-info/direct_url.json",
+    "Lib/site-packages/colorcet-2.0.6.dist-info/entry_points.txt",
+    "Lib/site-packages/colorcet-2.0.6.dist-info/top_level.txt",
+    "Lib/site-packages/colorcet/.version",
+    "Lib/site-packages/colorcet/__init__.py",
+    "Lib/site-packages/colorcet/__main__.py",
+    "Lib/site-packages/colorcet/examples/assets/images/census_fire.png",
+    "Lib/site-packages/colorcet/examples/assets/images/census_hot.png",
+    "Lib/site-packages/colorcet/examples/assets/images/fire.png",
+    "Lib/site-packages/colorcet/examples/assets/images/hot.png",
+    "Lib/site-packages/colorcet/examples/assets/images/jet.png",
+    "Lib/site-packages/colorcet/examples/assets/images/named.png",
+    "Lib/site-packages/colorcet/examples/assets/images/rainbow.png",
+    "Lib/site-packages/colorcet/examples/assets/write_named.py",
+    "Lib/site-packages/colorcet/examples/index.ipynb",
+    "Lib/site-packages/colorcet/examples/user_guide/Categorical.ipynb",
+    "Lib/site-packages/colorcet/examples/user_guide/Continuous.ipynb",
+    "Lib/site-packages/colorcet/examples/user_guide/index.ipynb",
+    "Lib/site-packages/colorcet/plotting.py",
+    "Lib/site-packages/colorcet/sineramp.py",
+    "Lib/site-packages/colorcet/tests/__init__.py",
+    "Lib/site-packages/colorcet/tests/test_aliases.py",
+    "Lib/site-packages/colorcet/tests/test_bokeh.py",
+    "Lib/site-packages/colorcet/tests/test_matplotlib.py",
+    "Lib/site-packages/colorcet/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/colorcet/__pycache__/__main__.cpython-39.pyc",
+    "Lib/site-packages/colorcet/examples/assets/__pycache__/write_named.cpython-39.pyc",
+    "Lib/site-packages/colorcet/__pycache__/plotting.cpython-39.pyc",
+    "Lib/site-packages/colorcet/__pycache__/sineramp.cpython-39.pyc",
+    "Lib/site-packages/colorcet/tests/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/colorcet/tests/__pycache__/test_aliases.cpython-39.pyc",
+    "Lib/site-packages/colorcet/tests/__pycache__/test_bokeh.cpython-39.pyc",
+    "Lib/site-packages/colorcet/tests/__pycache__/test_matplotlib.cpython-39.pyc"
+  ],
+  "fn": "colorcet-2.0.6-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "37a28138599c160f9f3dc4d1b0c35848",
+  "legacy_bz2_size": 1557143,
+  "license": "CC-BY-4.0",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\colorcet-2.0.6-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "4312e829ecde2bfbe23dd174085b45bf",
+  "name": "colorcet",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\colorcet-2.0.6-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "python-scripts/colorcet",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "prefix_placeholder": "/tmp/build/80754af9/colorcet_1611168489822/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "sha256": "8ca0a27bb7374218ab766ab0fb249f64a8cdef3a95a59b82e8c521d767775afc",
+        "sha256_in_prefix": "770266a7dd636b2a1e8d71abae63baee77ef7741e730c1c3c2fa6f83c07e4c55",
+        "size_in_bytes": 499
+      },
+      {
+        "_path": "Lib/site-packages/colorcet/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/colorcet/__pycache__/__main__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/colorcet/examples/assets/__pycache__/write_named.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/colorcet/__pycache__/plotting.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/colorcet/__pycache__/sineramp.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/colorcet/tests/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/colorcet/tests/__pycache__/test_aliases.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/colorcet/tests/__pycache__/test_bokeh.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/colorcet/tests/__pycache__/test_matplotlib.cpython-39.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "colorcet==2.0.6=pyhd3eb1b0_0",
+  "sha256": "67bcde33f38e2d58f9f69a8a4e3ad024ea74fcb561a5313ca4d4d87cd6205b9e",
+  "size": 1494660,
+  "subdir": "noarch",
+  "timestamp": 1611168531905,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/colorcet-2.0.6-pyhd3eb1b0_0.conda",
+  "version": "2.0.6"
+}

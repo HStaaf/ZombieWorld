@@ -1,0 +1,376 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "aiohttp >=3.6.2,<4.0.0dev",
+    "cachetools >=2.0.0,<5.0",
+    "pyasn1-modules >=0.2.1",
+    "pyopenssl >=20.0.0",
+    "python >=3.6",
+    "requests >=2.20.0,<3.0.0dev",
+    "rsa >=3.1.4,<5",
+    "setuptools >=40.3.0",
+    "six >=1.9.0"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\google-auth-1.33.0-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/google/auth/__init__.py",
+    "Lib/site-packages/google/auth/_cloud_sdk.py",
+    "Lib/site-packages/google/auth/_credentials_async.py",
+    "Lib/site-packages/google/auth/_default.py",
+    "Lib/site-packages/google/auth/_default_async.py",
+    "Lib/site-packages/google/auth/_helpers.py",
+    "Lib/site-packages/google/auth/_jwt_async.py",
+    "Lib/site-packages/google/auth/_oauth2client.py",
+    "Lib/site-packages/google/auth/_service_account_info.py",
+    "Lib/site-packages/google/auth/app_engine.py",
+    "Lib/site-packages/google/auth/aws.py",
+    "Lib/site-packages/google/auth/compute_engine/__init__.py",
+    "Lib/site-packages/google/auth/compute_engine/_metadata.py",
+    "Lib/site-packages/google/auth/compute_engine/credentials.py",
+    "Lib/site-packages/google/auth/credentials.py",
+    "Lib/site-packages/google/auth/crypt/__init__.py",
+    "Lib/site-packages/google/auth/crypt/_cryptography_rsa.py",
+    "Lib/site-packages/google/auth/crypt/_helpers.py",
+    "Lib/site-packages/google/auth/crypt/_python_rsa.py",
+    "Lib/site-packages/google/auth/crypt/base.py",
+    "Lib/site-packages/google/auth/crypt/es256.py",
+    "Lib/site-packages/google/auth/crypt/rsa.py",
+    "Lib/site-packages/google/auth/downscoped.py",
+    "Lib/site-packages/google/auth/environment_vars.py",
+    "Lib/site-packages/google/auth/exceptions.py",
+    "Lib/site-packages/google/auth/external_account.py",
+    "Lib/site-packages/google/auth/iam.py",
+    "Lib/site-packages/google/auth/identity_pool.py",
+    "Lib/site-packages/google/auth/impersonated_credentials.py",
+    "Lib/site-packages/google/auth/jwt.py",
+    "Lib/site-packages/google/auth/transport/__init__.py",
+    "Lib/site-packages/google/auth/transport/_aiohttp_requests.py",
+    "Lib/site-packages/google/auth/transport/_http_client.py",
+    "Lib/site-packages/google/auth/transport/_mtls_helper.py",
+    "Lib/site-packages/google/auth/transport/grpc.py",
+    "Lib/site-packages/google/auth/transport/mtls.py",
+    "Lib/site-packages/google/auth/transport/requests.py",
+    "Lib/site-packages/google/auth/transport/urllib3.py",
+    "Lib/site-packages/google/auth/version.py",
+    "Lib/site-packages/google/oauth2/__init__.py",
+    "Lib/site-packages/google/oauth2/_client.py",
+    "Lib/site-packages/google/oauth2/_client_async.py",
+    "Lib/site-packages/google/oauth2/_credentials_async.py",
+    "Lib/site-packages/google/oauth2/_id_token_async.py",
+    "Lib/site-packages/google/oauth2/_reauth_async.py",
+    "Lib/site-packages/google/oauth2/_service_account_async.py",
+    "Lib/site-packages/google/oauth2/challenges.py",
+    "Lib/site-packages/google/oauth2/credentials.py",
+    "Lib/site-packages/google/oauth2/id_token.py",
+    "Lib/site-packages/google/oauth2/reauth.py",
+    "Lib/site-packages/google/oauth2/service_account.py",
+    "Lib/site-packages/google/oauth2/sts.py",
+    "Lib/site-packages/google/oauth2/utils.py",
+    "Lib/site-packages/google_auth-1.33.0-py3.9-nspkg.pth",
+    "Lib/site-packages/google_auth-1.33.0.dist-info/INSTALLER",
+    "Lib/site-packages/google_auth-1.33.0.dist-info/LICENSE",
+    "Lib/site-packages/google_auth-1.33.0.dist-info/METADATA",
+    "Lib/site-packages/google_auth-1.33.0.dist-info/RECORD",
+    "Lib/site-packages/google_auth-1.33.0.dist-info/REQUESTED",
+    "Lib/site-packages/google_auth-1.33.0.dist-info/WHEEL",
+    "Lib/site-packages/google_auth-1.33.0.dist-info/direct_url.json",
+    "Lib/site-packages/google_auth-1.33.0.dist-info/namespace_packages.txt",
+    "Lib/site-packages/google_auth-1.33.0.dist-info/top_level.txt",
+    "Lib/site-packages/google/auth/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/_cloud_sdk.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/_credentials_async.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/_default.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/_default_async.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/_helpers.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/_jwt_async.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/_oauth2client.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/_service_account_info.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/app_engine.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/aws.cpython-39.pyc",
+    "Lib/site-packages/google/auth/compute_engine/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/google/auth/compute_engine/__pycache__/_metadata.cpython-39.pyc",
+    "Lib/site-packages/google/auth/compute_engine/__pycache__/credentials.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/credentials.cpython-39.pyc",
+    "Lib/site-packages/google/auth/crypt/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/google/auth/crypt/__pycache__/_cryptography_rsa.cpython-39.pyc",
+    "Lib/site-packages/google/auth/crypt/__pycache__/_helpers.cpython-39.pyc",
+    "Lib/site-packages/google/auth/crypt/__pycache__/_python_rsa.cpython-39.pyc",
+    "Lib/site-packages/google/auth/crypt/__pycache__/base.cpython-39.pyc",
+    "Lib/site-packages/google/auth/crypt/__pycache__/es256.cpython-39.pyc",
+    "Lib/site-packages/google/auth/crypt/__pycache__/rsa.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/downscoped.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/environment_vars.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/exceptions.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/external_account.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/iam.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/identity_pool.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/impersonated_credentials.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/jwt.cpython-39.pyc",
+    "Lib/site-packages/google/auth/transport/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/google/auth/transport/__pycache__/_aiohttp_requests.cpython-39.pyc",
+    "Lib/site-packages/google/auth/transport/__pycache__/_http_client.cpython-39.pyc",
+    "Lib/site-packages/google/auth/transport/__pycache__/_mtls_helper.cpython-39.pyc",
+    "Lib/site-packages/google/auth/transport/__pycache__/grpc.cpython-39.pyc",
+    "Lib/site-packages/google/auth/transport/__pycache__/mtls.cpython-39.pyc",
+    "Lib/site-packages/google/auth/transport/__pycache__/requests.cpython-39.pyc",
+    "Lib/site-packages/google/auth/transport/__pycache__/urllib3.cpython-39.pyc",
+    "Lib/site-packages/google/auth/__pycache__/version.cpython-39.pyc",
+    "Lib/site-packages/google/oauth2/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/google/oauth2/__pycache__/_client.cpython-39.pyc",
+    "Lib/site-packages/google/oauth2/__pycache__/_client_async.cpython-39.pyc",
+    "Lib/site-packages/google/oauth2/__pycache__/_credentials_async.cpython-39.pyc",
+    "Lib/site-packages/google/oauth2/__pycache__/_id_token_async.cpython-39.pyc",
+    "Lib/site-packages/google/oauth2/__pycache__/_reauth_async.cpython-39.pyc",
+    "Lib/site-packages/google/oauth2/__pycache__/_service_account_async.cpython-39.pyc",
+    "Lib/site-packages/google/oauth2/__pycache__/challenges.cpython-39.pyc",
+    "Lib/site-packages/google/oauth2/__pycache__/credentials.cpython-39.pyc",
+    "Lib/site-packages/google/oauth2/__pycache__/id_token.cpython-39.pyc",
+    "Lib/site-packages/google/oauth2/__pycache__/reauth.cpython-39.pyc",
+    "Lib/site-packages/google/oauth2/__pycache__/service_account.cpython-39.pyc",
+    "Lib/site-packages/google/oauth2/__pycache__/sts.cpython-39.pyc",
+    "Lib/site-packages/google/oauth2/__pycache__/utils.cpython-39.pyc"
+  ],
+  "fn": "google-auth-1.33.0-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "8ca0e80b4f68bd046ea539709a370add",
+  "legacy_bz2_size": 82565,
+  "license": "Apache-2.0",
+  "license_family": "Apache",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\google-auth-1.33.0-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "545a49bbc677bbd79d2a107a6174c25d",
+  "name": "google-auth",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\google-auth-1.33.0-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/_cloud_sdk.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/_credentials_async.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/_default.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/_default_async.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/_helpers.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/_jwt_async.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/_oauth2client.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/_service_account_info.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/app_engine.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/aws.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/compute_engine/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/compute_engine/__pycache__/_metadata.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/compute_engine/__pycache__/credentials.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/credentials.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/crypt/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/crypt/__pycache__/_cryptography_rsa.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/crypt/__pycache__/_helpers.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/crypt/__pycache__/_python_rsa.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/crypt/__pycache__/base.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/crypt/__pycache__/es256.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/crypt/__pycache__/rsa.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/downscoped.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/environment_vars.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/exceptions.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/external_account.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/iam.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/identity_pool.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/impersonated_credentials.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/jwt.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/transport/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/transport/__pycache__/_aiohttp_requests.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/transport/__pycache__/_http_client.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/transport/__pycache__/_mtls_helper.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/transport/__pycache__/grpc.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/transport/__pycache__/mtls.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/transport/__pycache__/requests.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/transport/__pycache__/urllib3.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/auth/__pycache__/version.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/oauth2/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/oauth2/__pycache__/_client.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/oauth2/__pycache__/_client_async.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/oauth2/__pycache__/_credentials_async.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/oauth2/__pycache__/_id_token_async.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/oauth2/__pycache__/_reauth_async.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/oauth2/__pycache__/_service_account_async.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/oauth2/__pycache__/challenges.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/oauth2/__pycache__/credentials.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/oauth2/__pycache__/id_token.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/oauth2/__pycache__/reauth.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/oauth2/__pycache__/service_account.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/oauth2/__pycache__/sts.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/oauth2/__pycache__/utils.cpython-39.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "google-auth==1.33.0=pyhd3eb1b0_0",
+  "sha256": "a33c838b7b1a86f78fe72901476e86157e3e4e79d24d33b9fa27a23cd897b59c",
+  "size": 81597,
+  "subdir": "noarch",
+  "timestamp": 1626320653038,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/google-auth-1.33.0-pyhd3eb1b0_0.conda",
+  "version": "1.33.0"
+}

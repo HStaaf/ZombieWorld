@@ -1,0 +1,62 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "python"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\pycodestyle-2.7.0-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/pycodestyle-2.7.0.dist-info/INSTALLER",
+    "Lib/site-packages/pycodestyle-2.7.0.dist-info/LICENSE",
+    "Lib/site-packages/pycodestyle-2.7.0.dist-info/METADATA",
+    "Lib/site-packages/pycodestyle-2.7.0.dist-info/RECORD",
+    "Lib/site-packages/pycodestyle-2.7.0.dist-info/REQUESTED",
+    "Lib/site-packages/pycodestyle-2.7.0.dist-info/WHEEL",
+    "Lib/site-packages/pycodestyle-2.7.0.dist-info/direct_url.json",
+    "Lib/site-packages/pycodestyle-2.7.0.dist-info/entry_points.txt",
+    "Lib/site-packages/pycodestyle-2.7.0.dist-info/namespace_packages.txt",
+    "Lib/site-packages/pycodestyle-2.7.0.dist-info/top_level.txt",
+    "Lib/site-packages/pycodestyle.py",
+    "Lib/site-packages/__pycache__/pycodestyle.cpython-39.pyc",
+    "Scripts/pycodestyle-script.py",
+    "Scripts/pycodestyle.exe"
+  ],
+  "fn": "pycodestyle-2.7.0-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "1b7380c26d67337dbbb644ddc81148e4",
+  "legacy_bz2_size": 39847,
+  "license": "MIT",
+  "license_family": "MIT",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\pycodestyle-2.7.0-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "30e8cdd78a0754c2d789d53fa465cd30",
+  "name": "pycodestyle",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\pycodestyle-2.7.0-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/__pycache__/pycodestyle.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Scripts/pycodestyle-script.py",
+        "path_type": "windows_python_entry_point_script"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "pycodestyle==2.7.0=pyhd3eb1b0_0",
+  "sha256": "250377acee595ce4de41ee3a81bd76a6cdf7f5a75c7dcf243921ff780c7afd00",
+  "size": 41551,
+  "subdir": "noarch",
+  "timestamp": 1615748595214,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/pycodestyle-2.7.0-pyhd3eb1b0_0.conda",
+  "version": "2.7.0"
+}

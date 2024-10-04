@@ -1,0 +1,53 @@
+{
+  "build": "pyh06a4308_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "python >=3.6"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\typing_extensions-4.1.1-pyh06a4308_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/typing_extensions-4.1.1.dist-info/INSTALLER",
+    "Lib/site-packages/typing_extensions-4.1.1.dist-info/LICENSE",
+    "Lib/site-packages/typing_extensions-4.1.1.dist-info/METADATA",
+    "Lib/site-packages/typing_extensions-4.1.1.dist-info/RECORD",
+    "Lib/site-packages/typing_extensions-4.1.1.dist-info/REQUESTED",
+    "Lib/site-packages/typing_extensions-4.1.1.dist-info/WHEEL",
+    "Lib/site-packages/typing_extensions-4.1.1.dist-info/direct_url.json",
+    "Lib/site-packages/typing_extensions.py",
+    "Lib/site-packages/__pycache__/typing_extensions.cpython-39.pyc"
+  ],
+  "fn": "typing_extensions-4.1.1-pyh06a4308_0.conda",
+  "legacy_bz2_md5": "378f11bbd770821ee8589d5616aa99e7",
+  "legacy_bz2_size": 29684,
+  "license": "PSF-2.0",
+  "license_family": "PSF",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\typing_extensions-4.1.1-pyh06a4308_0",
+    "type": 1
+  },
+  "md5": "8d4303f11560fe9621c962e87cf64d27",
+  "name": "typing_extensions",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\typing_extensions-4.1.1-pyh06a4308_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/__pycache__/typing_extensions.cpython-39.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "typing_extensions==4.1.1=pyh06a4308_0",
+  "sha256": "1620b404b9b4bb937c03276adcebfe3cffe5df65911b2680169edc9a7c5101e8",
+  "size": 28674,
+  "subdir": "noarch",
+  "timestamp": 1647553097996,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/typing_extensions-4.1.1-pyh06a4308_0.conda",
+  "version": "4.1.1"
+}

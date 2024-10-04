@@ -1,0 +1,45 @@
+{
+  "build": "py39haa95532_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.9,<3.10.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\mccabe-0.6.1-py39haa95532_1",
+  "features": "",
+  "files": [
+    "Lib/site-packages/__pycache__/mccabe.cpython-39.pyc",
+    "Lib/site-packages/mccabe-0.6.1-py3.9.egg-info/PKG-INFO",
+    "Lib/site-packages/mccabe-0.6.1-py3.9.egg-info/SOURCES.txt",
+    "Lib/site-packages/mccabe-0.6.1-py3.9.egg-info/dependency_links.txt",
+    "Lib/site-packages/mccabe-0.6.1-py3.9.egg-info/entry_points.txt",
+    "Lib/site-packages/mccabe-0.6.1-py3.9.egg-info/not-zip-safe",
+    "Lib/site-packages/mccabe-0.6.1-py3.9.egg-info/top_level.txt",
+    "Lib/site-packages/mccabe.py"
+  ],
+  "fn": "mccabe-0.6.1-py39haa95532_1.conda",
+  "legacy_bz2_md5": "4656573a6c2fcae4e809551578fd3ff2",
+  "legacy_bz2_size": 16280,
+  "license": "MIT",
+  "license_family": "MIT",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\mccabe-0.6.1-py39haa95532_1",
+    "type": 1
+  },
+  "md5": "2f27f44a0fe935b1226714fa065e75dc",
+  "name": "mccabe",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\mccabe-0.6.1-py39haa95532_1.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "mccabe==0.6.1=py39haa95532_1",
+  "sha256": "717a78c98ba5caf17ece7bf3c9ec252c17ce111c8aa44e0d9435a302b7ed5ab0",
+  "size": 16762,
+  "subdir": "win-64",
+  "timestamp": 1607574188836,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/mccabe-0.6.1-py39haa95532_1.conda",
+  "version": "0.6.1"
+}

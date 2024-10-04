@@ -1,0 +1,47 @@
+{
+  "build": "py39haa95532_2",
+  "build_number": 2,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.9,<3.10.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\locket-0.2.1-py39haa95532_2",
+  "features": "",
+  "files": [
+    "Lib/site-packages/locket-0.2.1.dist-info/INSTALLER",
+    "Lib/site-packages/locket-0.2.1.dist-info/LICENSE",
+    "Lib/site-packages/locket-0.2.1.dist-info/METADATA",
+    "Lib/site-packages/locket-0.2.1.dist-info/RECORD",
+    "Lib/site-packages/locket-0.2.1.dist-info/REQUESTED",
+    "Lib/site-packages/locket-0.2.1.dist-info/WHEEL",
+    "Lib/site-packages/locket-0.2.1.dist-info/direct_url.json",
+    "Lib/site-packages/locket-0.2.1.dist-info/top_level.txt",
+    "Lib/site-packages/locket/__init__.py",
+    "Lib/site-packages/locket/__pycache__/__init__.cpython-39.pyc"
+  ],
+  "fn": "locket-0.2.1-py39haa95532_2.conda",
+  "legacy_bz2_md5": "3ba4c31a7c10b7f2473fe1b7e6601c9e",
+  "legacy_bz2_size": 12097,
+  "license": "BSD-2-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\locket-0.2.1-py39haa95532_2",
+    "type": 1
+  },
+  "md5": "17dc47c798ac840907a8f0eedefcf07d",
+  "name": "locket",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\locket-0.2.1-py39haa95532_2.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "locket==0.2.1=py39haa95532_2",
+  "sha256": "05ec93b8ac0b2dd9a15a9627d07ea59adc15432920e147385a5233048e88cb23",
+  "size": 12108,
+  "subdir": "win-64",
+  "timestamp": 1647006333124,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/locket-0.2.1-py39haa95532_2.conda",
+  "version": "0.2.1"
+}

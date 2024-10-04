@@ -1,0 +1,47 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [
+    "openssl !=1.1.1e"
+  ],
+  "depends": [
+    "bokeh >=2.1.1",
+    "cytoolz >=0.8.2",
+    "dask-core 2022.2.1.*",
+    "distributed 2022.2.1.*",
+    "jinja2",
+    "numpy >=1.18",
+    "pandas >=1.0",
+    "python >=3.8"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\dask-2022.2.1-pyhd3eb1b0_0",
+  "features": "",
+  "files": [],
+  "fn": "dask-2022.2.1-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "ffe8f686859b3e1f0db03c8269e02f01",
+  "legacy_bz2_size": 4646,
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\dask-2022.2.1-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "e93e76ac37baa57bb5697f1cff83146f",
+  "name": "dask",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\dask-2022.2.1-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "dask==2022.2.1=pyhd3eb1b0_0",
+  "sha256": "da7a21e60d806f963c2f08ad6701bccec86b377e4056e4b16562552d775ae162",
+  "size": 4948,
+  "subdir": "noarch",
+  "timestamp": 1647273620022,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/dask-2022.2.1-pyhd3eb1b0_0.conda",
+  "version": "2022.2.1"
+}

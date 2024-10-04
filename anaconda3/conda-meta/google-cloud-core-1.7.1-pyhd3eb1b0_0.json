@@ -1,0 +1,108 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "google-api-core >=1.21.0,<2.0.0dev",
+    "google-auth >=1.24.0,<2.0.0dev",
+    "grpcio >=1.8.2,<2.0.0dev",
+    "python >=3.6",
+    "six >=1.12.0"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\google-cloud-core-1.7.1-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/google/cloud/_helpers.py",
+    "Lib/site-packages/google/cloud/_http.py",
+    "Lib/site-packages/google/cloud/_testing.py",
+    "Lib/site-packages/google/cloud/client.py",
+    "Lib/site-packages/google/cloud/environment_vars.py",
+    "Lib/site-packages/google/cloud/exceptions.py",
+    "Lib/site-packages/google/cloud/obsolete.py",
+    "Lib/site-packages/google/cloud/operation.py",
+    "Lib/site-packages/google/cloud/version.py",
+    "Lib/site-packages/google_cloud_core-1.7.1-py3.9-nspkg.pth",
+    "Lib/site-packages/google_cloud_core-1.7.1.dist-info/INSTALLER",
+    "Lib/site-packages/google_cloud_core-1.7.1.dist-info/LICENSE",
+    "Lib/site-packages/google_cloud_core-1.7.1.dist-info/METADATA",
+    "Lib/site-packages/google_cloud_core-1.7.1.dist-info/RECORD",
+    "Lib/site-packages/google_cloud_core-1.7.1.dist-info/REQUESTED",
+    "Lib/site-packages/google_cloud_core-1.7.1.dist-info/WHEEL",
+    "Lib/site-packages/google_cloud_core-1.7.1.dist-info/direct_url.json",
+    "Lib/site-packages/google_cloud_core-1.7.1.dist-info/namespace_packages.txt",
+    "Lib/site-packages/google_cloud_core-1.7.1.dist-info/top_level.txt",
+    "Lib/site-packages/google/cloud/__pycache__/_helpers.cpython-39.pyc",
+    "Lib/site-packages/google/cloud/__pycache__/_http.cpython-39.pyc",
+    "Lib/site-packages/google/cloud/__pycache__/_testing.cpython-39.pyc",
+    "Lib/site-packages/google/cloud/__pycache__/client.cpython-39.pyc",
+    "Lib/site-packages/google/cloud/__pycache__/environment_vars.cpython-39.pyc",
+    "Lib/site-packages/google/cloud/__pycache__/exceptions.cpython-39.pyc",
+    "Lib/site-packages/google/cloud/__pycache__/obsolete.cpython-39.pyc",
+    "Lib/site-packages/google/cloud/__pycache__/operation.cpython-39.pyc",
+    "Lib/site-packages/google/cloud/__pycache__/version.cpython-39.pyc"
+  ],
+  "fn": "google-cloud-core-1.7.1-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "22d6b6bee3c47ad32667fcc4f2398210",
+  "legacy_bz2_size": 27158,
+  "license": "Apache-2.0",
+  "license_family": "Apache",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\google-cloud-core-1.7.1-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "aee2446e678b6170f7585642a9a694cd",
+  "name": "google-cloud-core",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\google-cloud-core-1.7.1-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/google/cloud/__pycache__/_helpers.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/cloud/__pycache__/_http.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/cloud/__pycache__/_testing.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/cloud/__pycache__/client.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/cloud/__pycache__/environment_vars.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/cloud/__pycache__/exceptions.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/cloud/__pycache__/obsolete.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/cloud/__pycache__/operation.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/google/cloud/__pycache__/version.cpython-39.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "google-cloud-core==1.7.1=pyhd3eb1b0_0",
+  "sha256": "6736e8b253e1243ebe1267c37d25a8a71546c1ebcb0c42548bb75ca6dbf64c08",
+  "size": 26092,
+  "subdir": "noarch",
+  "timestamp": 1625077467783,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/google-cloud-core-1.7.1-pyhd3eb1b0_0.conda",
+  "version": "1.7.1"
+}

@@ -1,0 +1,61 @@
+{
+  "build": "py39h2bbff1b_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "cffi >=1.0.0",
+    "libcrc32c >=1.1.1,<1.2.0a0",
+    "python >=3.9,<3.10.0a0",
+    "vc >=14.1,<15.0a0",
+    "vs2015_runtime >=14.16.27012,<15.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\google-crc32c-1.1.2-py39h2bbff1b_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/google_crc32c-1.1.2.dist-info/INSTALLER",
+    "Lib/site-packages/google_crc32c-1.1.2.dist-info/LICENSE",
+    "Lib/site-packages/google_crc32c-1.1.2.dist-info/METADATA",
+    "Lib/site-packages/google_crc32c-1.1.2.dist-info/RECORD",
+    "Lib/site-packages/google_crc32c-1.1.2.dist-info/REQUESTED",
+    "Lib/site-packages/google_crc32c-1.1.2.dist-info/WHEEL",
+    "Lib/site-packages/google_crc32c-1.1.2.dist-info/direct_url.json",
+    "Lib/site-packages/google_crc32c-1.1.2.dist-info/top_level.txt",
+    "Lib/site-packages/google_crc32c-1.1.2.dist-info/zip-safe",
+    "Lib/site-packages/google_crc32c/__config__.py",
+    "Lib/site-packages/google_crc32c/__init__.py",
+    "Lib/site-packages/google_crc32c/__pycache__/__config__.cpython-39.pyc",
+    "Lib/site-packages/google_crc32c/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/google_crc32c/__pycache__/_checksum.cpython-39.pyc",
+    "Lib/site-packages/google_crc32c/__pycache__/cffi.cpython-39.pyc",
+    "Lib/site-packages/google_crc32c/__pycache__/python.cpython-39.pyc",
+    "Lib/site-packages/google_crc32c/_checksum.py",
+    "Lib/site-packages/google_crc32c/_crc32c_cffi.pyd",
+    "Lib/site-packages/google_crc32c/cffi.py",
+    "Lib/site-packages/google_crc32c/python.py"
+  ],
+  "fn": "google-crc32c-1.1.2-py39h2bbff1b_0.conda",
+  "legacy_bz2_md5": "0e8194f0c2f6a51972371738eacd9337",
+  "legacy_bz2_size": 27032,
+  "license": "Apache-2.0",
+  "license_family": "Apache",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\google-crc32c-1.1.2-py39h2bbff1b_0",
+    "type": 1
+  },
+  "md5": "8ccbf566bac31dd05e4b65469915fb84",
+  "name": "google-crc32c",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\google-crc32c-1.1.2-py39h2bbff1b_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "google-crc32c==1.1.2=py39h2bbff1b_0",
+  "sha256": "c9bbea29a3c72c1718848af2231c8b76399ac5ffadf941984c905e3580f1a63a",
+  "size": 25382,
+  "subdir": "win-64",
+  "timestamp": 1613234316430,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/google-crc32c-1.1.2-py39h2bbff1b_0.conda",
+  "version": "1.1.2"
+}

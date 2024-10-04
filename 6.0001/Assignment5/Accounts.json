@@ -1,0 +1,32 @@
+{
+  "1002": {
+    "customer_record_id": 111111,
+    "record_id": 1002,
+    "balance": 1000.0,
+    "account_type": "debit account"
+  },
+  "1001": {
+    "customer_record_id": 111111,
+    "record_id": 1001,
+    "balance": 5000.0,
+    "account_type": "debit account"
+  },
+  "1004": {
+    "customer_record_id": 111112,
+    "record_id": 1004,
+    "balance": 500.0,
+    "account_type": "debit account"
+  },
+  "1003": {
+    "customer_record_id": 111112,
+    "record_id": 1003,
+    "balance": 0.0,
+    "account_type": "debit account"
+  },
+  "1005": {
+    "customer_record_id": 111113,
+    "record_id": 1005,
+    "balance": 200.0,
+    "account_type": "debit account"
+  }
+}

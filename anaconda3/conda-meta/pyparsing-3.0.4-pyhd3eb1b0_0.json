@@ -1,0 +1,115 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "python >=3.6"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\pyparsing-3.0.4-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/pyparsing-3.0.4.dist-info/INSTALLER",
+    "Lib/site-packages/pyparsing-3.0.4.dist-info/LICENSE",
+    "Lib/site-packages/pyparsing-3.0.4.dist-info/METADATA",
+    "Lib/site-packages/pyparsing-3.0.4.dist-info/RECORD",
+    "Lib/site-packages/pyparsing-3.0.4.dist-info/REQUESTED",
+    "Lib/site-packages/pyparsing-3.0.4.dist-info/WHEEL",
+    "Lib/site-packages/pyparsing-3.0.4.dist-info/direct_url.json",
+    "Lib/site-packages/pyparsing-3.0.4.dist-info/top_level.txt",
+    "Lib/site-packages/pyparsing/__init__.py",
+    "Lib/site-packages/pyparsing/actions.py",
+    "Lib/site-packages/pyparsing/common.py",
+    "Lib/site-packages/pyparsing/core.py",
+    "Lib/site-packages/pyparsing/diagram/__init__.py",
+    "Lib/site-packages/pyparsing/diagram/template.jinja2",
+    "Lib/site-packages/pyparsing/exceptions.py",
+    "Lib/site-packages/pyparsing/helpers.py",
+    "Lib/site-packages/pyparsing/results.py",
+    "Lib/site-packages/pyparsing/testing.py",
+    "Lib/site-packages/pyparsing/unicode.py",
+    "Lib/site-packages/pyparsing/util.py",
+    "Lib/site-packages/pyparsing/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/pyparsing/__pycache__/actions.cpython-39.pyc",
+    "Lib/site-packages/pyparsing/__pycache__/common.cpython-39.pyc",
+    "Lib/site-packages/pyparsing/__pycache__/core.cpython-39.pyc",
+    "Lib/site-packages/pyparsing/diagram/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/pyparsing/__pycache__/exceptions.cpython-39.pyc",
+    "Lib/site-packages/pyparsing/__pycache__/helpers.cpython-39.pyc",
+    "Lib/site-packages/pyparsing/__pycache__/results.cpython-39.pyc",
+    "Lib/site-packages/pyparsing/__pycache__/testing.cpython-39.pyc",
+    "Lib/site-packages/pyparsing/__pycache__/unicode.cpython-39.pyc",
+    "Lib/site-packages/pyparsing/__pycache__/util.cpython-39.pyc"
+  ],
+  "fn": "pyparsing-3.0.4-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "e91ec54770326963c1b7e3641cb91e7a",
+  "legacy_bz2_size": 79942,
+  "license": "MIT",
+  "license_family": "MIT",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\pyparsing-3.0.4-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "6bca2ae9c9aae9ccdebcb8cf2aa87cb3",
+  "name": "pyparsing",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\pyparsing-3.0.4-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/pyparsing/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pyparsing/__pycache__/actions.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pyparsing/__pycache__/common.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pyparsing/__pycache__/core.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pyparsing/diagram/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pyparsing/__pycache__/exceptions.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pyparsing/__pycache__/helpers.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pyparsing/__pycache__/results.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pyparsing/__pycache__/testing.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pyparsing/__pycache__/unicode.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pyparsing/__pycache__/util.cpython-39.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "pyparsing==3.0.4=pyhd3eb1b0_0",
+  "sha256": "283f6336e6c02b1fb0310b10a609628631b97f280d30320655f31219d7baf568",
+  "size": 82524,
+  "subdir": "noarch",
+  "timestamp": 1635766101903,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/pyparsing-3.0.4-pyhd3eb1b0_0.conda",
+  "version": "3.0.4"
+}

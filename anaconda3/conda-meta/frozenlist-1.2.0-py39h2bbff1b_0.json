@@ -1,0 +1,54 @@
+{
+  "build": "py39h2bbff1b_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.9,<3.10.0a0",
+    "vc >=14.1,<15.0a0",
+    "vs2015_runtime >=14.16.27012,<15.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\frozenlist-1.2.0-py39h2bbff1b_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/frozenlist-1.2.0.dist-info/INSTALLER",
+    "Lib/site-packages/frozenlist-1.2.0.dist-info/LICENSE",
+    "Lib/site-packages/frozenlist-1.2.0.dist-info/METADATA",
+    "Lib/site-packages/frozenlist-1.2.0.dist-info/RECORD",
+    "Lib/site-packages/frozenlist-1.2.0.dist-info/REQUESTED",
+    "Lib/site-packages/frozenlist-1.2.0.dist-info/WHEEL",
+    "Lib/site-packages/frozenlist-1.2.0.dist-info/direct_url.json",
+    "Lib/site-packages/frozenlist-1.2.0.dist-info/top_level.txt",
+    "Lib/site-packages/frozenlist/__init__.py",
+    "Lib/site-packages/frozenlist/__init__.pyi",
+    "Lib/site-packages/frozenlist/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/frozenlist/_frozenlist.c",
+    "Lib/site-packages/frozenlist/_frozenlist.cp39-win_amd64.pyd",
+    "Lib/site-packages/frozenlist/_frozenlist.pyx",
+    "Lib/site-packages/frozenlist/py.typed"
+  ],
+  "fn": "frozenlist-1.2.0-py39h2bbff1b_0.conda",
+  "legacy_bz2_md5": "00e084d37247a1511cc64731b7ad1701",
+  "legacy_bz2_size": 82732,
+  "license": "Apache-2.0",
+  "license_family": "Apache",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\frozenlist-1.2.0-py39h2bbff1b_0",
+    "type": 1
+  },
+  "md5": "a87fde8386724a404c605564c854ed1e",
+  "name": "frozenlist",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\frozenlist-1.2.0-py39h2bbff1b_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "frozenlist==1.2.0=py39h2bbff1b_0",
+  "sha256": "8e3cc39286f7e02db3c8e6c3691f4b54b390b5f4cafd42fb2f960772fcc05756",
+  "size": 78865,
+  "subdir": "win-64",
+  "timestamp": 1637767352065,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/frozenlist-1.2.0-py39h2bbff1b_0.conda",
+  "version": "1.2.0"
+}

@@ -1,0 +1,277 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "autopep8",
+    "flake8 >=3.8.0,<4.0.0",
+    "jedi >=0.17.2,<0.19",
+    "mccabe >=0.6.0,<0.7.0",
+    "pluggy",
+    "pycodestyle >=2.7.0,<2.8.0",
+    "pydocstyle >=2.0.0",
+    "pyflakes >=2.3.0,<2.4.0",
+    "pylint >=2.5.0,<2.10.0",
+    "python >=3.6",
+    "python-lsp-jsonrpc >=1.0.0",
+    "rope >=0.10.5",
+    "setuptools >=39.0.0",
+    "ujson >=3.0",
+    "yapf"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\python-lsp-server-1.2.4-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/pylsp/__init__.py",
+    "Lib/site-packages/pylsp/__main__.py",
+    "Lib/site-packages/pylsp/_utils.py",
+    "Lib/site-packages/pylsp/_version.py",
+    "Lib/site-packages/pylsp/config/__init__.py",
+    "Lib/site-packages/pylsp/config/config.py",
+    "Lib/site-packages/pylsp/config/flake8_conf.py",
+    "Lib/site-packages/pylsp/config/pycodestyle_conf.py",
+    "Lib/site-packages/pylsp/config/source.py",
+    "Lib/site-packages/pylsp/hookspecs.py",
+    "Lib/site-packages/pylsp/lsp.py",
+    "Lib/site-packages/pylsp/plugins/__init__.py",
+    "Lib/site-packages/pylsp/plugins/autopep8_format.py",
+    "Lib/site-packages/pylsp/plugins/definition.py",
+    "Lib/site-packages/pylsp/plugins/flake8_lint.py",
+    "Lib/site-packages/pylsp/plugins/folding.py",
+    "Lib/site-packages/pylsp/plugins/highlight.py",
+    "Lib/site-packages/pylsp/plugins/hover.py",
+    "Lib/site-packages/pylsp/plugins/jedi_completion.py",
+    "Lib/site-packages/pylsp/plugins/jedi_rename.py",
+    "Lib/site-packages/pylsp/plugins/mccabe_lint.py",
+    "Lib/site-packages/pylsp/plugins/preload_imports.py",
+    "Lib/site-packages/pylsp/plugins/pycodestyle_lint.py",
+    "Lib/site-packages/pylsp/plugins/pydocstyle_lint.py",
+    "Lib/site-packages/pylsp/plugins/pyflakes_lint.py",
+    "Lib/site-packages/pylsp/plugins/pylint_lint.py",
+    "Lib/site-packages/pylsp/plugins/references.py",
+    "Lib/site-packages/pylsp/plugins/rope_completion.py",
+    "Lib/site-packages/pylsp/plugins/rope_rename.py",
+    "Lib/site-packages/pylsp/plugins/signature.py",
+    "Lib/site-packages/pylsp/plugins/symbols.py",
+    "Lib/site-packages/pylsp/plugins/yapf_format.py",
+    "Lib/site-packages/pylsp/python_lsp.py",
+    "Lib/site-packages/pylsp/uris.py",
+    "Lib/site-packages/pylsp/workspace.py",
+    "Lib/site-packages/python_lsp_server-1.2.4-py3.10.egg-info/PKG-INFO",
+    "Lib/site-packages/python_lsp_server-1.2.4-py3.10.egg-info/SOURCES.txt",
+    "Lib/site-packages/python_lsp_server-1.2.4-py3.10.egg-info/dependency_links.txt",
+    "Lib/site-packages/python_lsp_server-1.2.4-py3.10.egg-info/entry_points.txt",
+    "Lib/site-packages/python_lsp_server-1.2.4-py3.10.egg-info/installed-files.txt",
+    "Lib/site-packages/python_lsp_server-1.2.4-py3.10.egg-info/requires.txt",
+    "Lib/site-packages/python_lsp_server-1.2.4-py3.10.egg-info/top_level.txt",
+    "Lib/site-packages/pylsp/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/pylsp/__pycache__/__main__.cpython-39.pyc",
+    "Lib/site-packages/pylsp/__pycache__/_utils.cpython-39.pyc",
+    "Lib/site-packages/pylsp/__pycache__/_version.cpython-39.pyc",
+    "Lib/site-packages/pylsp/config/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/pylsp/config/__pycache__/config.cpython-39.pyc",
+    "Lib/site-packages/pylsp/config/__pycache__/flake8_conf.cpython-39.pyc",
+    "Lib/site-packages/pylsp/config/__pycache__/pycodestyle_conf.cpython-39.pyc",
+    "Lib/site-packages/pylsp/config/__pycache__/source.cpython-39.pyc",
+    "Lib/site-packages/pylsp/__pycache__/hookspecs.cpython-39.pyc",
+    "Lib/site-packages/pylsp/__pycache__/lsp.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/autopep8_format.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/definition.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/flake8_lint.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/folding.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/highlight.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/hover.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/jedi_completion.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/jedi_rename.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/mccabe_lint.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/preload_imports.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/pycodestyle_lint.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/pydocstyle_lint.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/pyflakes_lint.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/pylint_lint.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/references.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/rope_completion.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/rope_rename.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/signature.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/symbols.cpython-39.pyc",
+    "Lib/site-packages/pylsp/plugins/__pycache__/yapf_format.cpython-39.pyc",
+    "Lib/site-packages/pylsp/__pycache__/python_lsp.cpython-39.pyc",
+    "Lib/site-packages/pylsp/__pycache__/uris.cpython-39.pyc",
+    "Lib/site-packages/pylsp/__pycache__/workspace.cpython-39.pyc",
+    "Scripts/pylsp-script.py",
+    "Scripts/pylsp.exe"
+  ],
+  "fn": "python-lsp-server-1.2.4-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "0200c8294ea04a74529f647a24f7fe99",
+  "legacy_bz2_size": 40313,
+  "license": "MIT",
+  "license_family": "MIT",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\python-lsp-server-1.2.4-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "2a9a2e0ccbfc462f7f1668e1dd30b1a3",
+  "name": "python-lsp-server",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\python-lsp-server-1.2.4-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/pylsp/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/__pycache__/__main__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/__pycache__/_utils.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/__pycache__/_version.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/config/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/config/__pycache__/config.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/config/__pycache__/flake8_conf.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/config/__pycache__/pycodestyle_conf.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/config/__pycache__/source.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/__pycache__/hookspecs.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/__pycache__/lsp.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/autopep8_format.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/definition.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/flake8_lint.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/folding.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/highlight.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/hover.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/jedi_completion.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/jedi_rename.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/mccabe_lint.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/preload_imports.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/pycodestyle_lint.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/pydocstyle_lint.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/pyflakes_lint.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/pylint_lint.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/references.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/rope_completion.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/rope_rename.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/signature.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/symbols.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/plugins/__pycache__/yapf_format.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/__pycache__/python_lsp.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/__pycache__/uris.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/pylsp/__pycache__/workspace.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Scripts/pylsp-script.py",
+        "path_type": "windows_python_entry_point_script"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "python-lsp-server==1.2.4=pyhd3eb1b0_0",
+  "sha256": "17f20549f5bf1244c73927d98c83888a99d669df62eaa820c3da1fb072ba0c75",
+  "size": 42150,
+  "subdir": "noarch",
+  "timestamp": 1634241091262,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/python-lsp-server-1.2.4-pyhd3eb1b0_0.conda",
+  "version": "1.2.4"
+}

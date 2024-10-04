@@ -1,0 +1,59 @@
+{
+  "build": "py39h2bbff1b_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.9,<3.10.0a0",
+    "vc >=14.1,<15.0a0",
+    "vs2015_runtime >=14.16.27012,<15.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\typed-ast-1.4.3-py39h2bbff1b_1",
+  "features": "",
+  "files": [
+    "Lib/site-packages/typed_ast-1.4.3.dist-info/INSTALLER",
+    "Lib/site-packages/typed_ast-1.4.3.dist-info/LICENSE",
+    "Lib/site-packages/typed_ast-1.4.3.dist-info/METADATA",
+    "Lib/site-packages/typed_ast-1.4.3.dist-info/RECORD",
+    "Lib/site-packages/typed_ast-1.4.3.dist-info/REQUESTED",
+    "Lib/site-packages/typed_ast-1.4.3.dist-info/WHEEL",
+    "Lib/site-packages/typed_ast-1.4.3.dist-info/direct_url.json",
+    "Lib/site-packages/typed_ast-1.4.3.dist-info/top_level.txt",
+    "Lib/site-packages/typed_ast/__init__.py",
+    "Lib/site-packages/typed_ast/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/typed_ast/__pycache__/ast27.cpython-39.pyc",
+    "Lib/site-packages/typed_ast/__pycache__/ast3.cpython-39.pyc",
+    "Lib/site-packages/typed_ast/__pycache__/conversions.cpython-39.pyc",
+    "Lib/site-packages/typed_ast/_ast27.cp39-win_amd64.pyd",
+    "Lib/site-packages/typed_ast/_ast3.cp39-win_amd64.pyd",
+    "Lib/site-packages/typed_ast/ast27.py",
+    "Lib/site-packages/typed_ast/ast3.py",
+    "Lib/site-packages/typed_ast/conversions.py",
+    "Lib/site-packages/typed_ast/tests/__pycache__/test_basics.cpython-39.pyc",
+    "Lib/site-packages/typed_ast/tests/test_basics.py"
+  ],
+  "fn": "typed-ast-1.4.3-py39h2bbff1b_1.conda",
+  "legacy_bz2_md5": "a4e011852b44bf1247a305a946fff3ed",
+  "legacy_bz2_size": 156513,
+  "license": "Apache-2.0 AND PSF-2.0 AND MIT",
+  "license_family": "Apache",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\typed-ast-1.4.3-py39h2bbff1b_1",
+    "type": 1
+  },
+  "md5": "d581bae0a174943e9b2d6d9be3f2d3b6",
+  "name": "typed-ast",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\typed-ast-1.4.3-py39h2bbff1b_1.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "typed-ast==1.4.3=py39h2bbff1b_1",
+  "sha256": "fdb0ce47aa1060541ec07efe9adac5ac796990210636ed07eacd36415b5619b5",
+  "size": 139921,
+  "subdir": "win-64",
+  "timestamp": 1624953885950,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/typed-ast-1.4.3-py39h2bbff1b_1.conda",
+  "version": "1.4.3"
+}

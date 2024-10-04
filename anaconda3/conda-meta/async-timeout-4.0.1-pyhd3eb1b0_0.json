@@ -1,0 +1,57 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "python >=3.6",
+    "typing-extensions >=3.6.5"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\async-timeout-4.0.1-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/async_timeout-4.0.1.dist-info/INSTALLER",
+    "Lib/site-packages/async_timeout-4.0.1.dist-info/LICENSE",
+    "Lib/site-packages/async_timeout-4.0.1.dist-info/METADATA",
+    "Lib/site-packages/async_timeout-4.0.1.dist-info/RECORD",
+    "Lib/site-packages/async_timeout-4.0.1.dist-info/REQUESTED",
+    "Lib/site-packages/async_timeout-4.0.1.dist-info/WHEEL",
+    "Lib/site-packages/async_timeout-4.0.1.dist-info/direct_url.json",
+    "Lib/site-packages/async_timeout-4.0.1.dist-info/top_level.txt",
+    "Lib/site-packages/async_timeout-4.0.1.dist-info/zip-safe",
+    "Lib/site-packages/async_timeout/__init__.py",
+    "Lib/site-packages/async_timeout/py.typed",
+    "Lib/site-packages/async_timeout/__pycache__/__init__.cpython-39.pyc"
+  ],
+  "fn": "async-timeout-4.0.1-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "27d55492055e0797d7392ff45328bfd1",
+  "legacy_bz2_size": 10292,
+  "license": "Apache-2.0",
+  "license_family": "Apache",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\async-timeout-4.0.1-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "57fec436a9eb51fc72a7c4c3bd2b6f95",
+  "name": "async-timeout",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\async-timeout-4.0.1-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/async_timeout/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "async-timeout==4.0.1=pyhd3eb1b0_0",
+  "sha256": "d9b3254053adf840172715111ac97141cab1278596cb3e3d796d780e0525ca3b",
+  "size": 10445,
+  "subdir": "noarch",
+  "timestamp": 1637851248734,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/async-timeout-4.0.1-pyhd3eb1b0_0.conda",
+  "version": "4.0.1"
+}

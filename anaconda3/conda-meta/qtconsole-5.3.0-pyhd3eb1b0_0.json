@@ -1,0 +1,317 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "ipykernel >=4.1",
+    "ipython_genutils",
+    "jupyter_client >=4.1",
+    "jupyter_core",
+    "pygments",
+    "pyqt",
+    "python >=3.7",
+    "pyzmq >=17.1",
+    "qtpy >=2.0.1",
+    "traitlets"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\qtconsole-5.3.0-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/qtconsole-5.3.0.dist-info/INSTALLER",
+    "Lib/site-packages/qtconsole-5.3.0.dist-info/LICENSE",
+    "Lib/site-packages/qtconsole-5.3.0.dist-info/METADATA",
+    "Lib/site-packages/qtconsole-5.3.0.dist-info/RECORD",
+    "Lib/site-packages/qtconsole-5.3.0.dist-info/REQUESTED",
+    "Lib/site-packages/qtconsole-5.3.0.dist-info/WHEEL",
+    "Lib/site-packages/qtconsole-5.3.0.dist-info/direct_url.json",
+    "Lib/site-packages/qtconsole-5.3.0.dist-info/entry_points.txt",
+    "Lib/site-packages/qtconsole-5.3.0.dist-info/top_level.txt",
+    "Lib/site-packages/qtconsole/__init__.py",
+    "Lib/site-packages/qtconsole/__main__.py",
+    "Lib/site-packages/qtconsole/_version.py",
+    "Lib/site-packages/qtconsole/ansi_code_processor.py",
+    "Lib/site-packages/qtconsole/base_frontend_mixin.py",
+    "Lib/site-packages/qtconsole/bracket_matcher.py",
+    "Lib/site-packages/qtconsole/call_tip_widget.py",
+    "Lib/site-packages/qtconsole/client.py",
+    "Lib/site-packages/qtconsole/comms.py",
+    "Lib/site-packages/qtconsole/completion_html.py",
+    "Lib/site-packages/qtconsole/completion_plain.py",
+    "Lib/site-packages/qtconsole/completion_widget.py",
+    "Lib/site-packages/qtconsole/console_widget.py",
+    "Lib/site-packages/qtconsole/frontend_widget.py",
+    "Lib/site-packages/qtconsole/history_console_widget.py",
+    "Lib/site-packages/qtconsole/inprocess.py",
+    "Lib/site-packages/qtconsole/ipython_widget.py",
+    "Lib/site-packages/qtconsole/jupyter_widget.py",
+    "Lib/site-packages/qtconsole/kernel_mixins.py",
+    "Lib/site-packages/qtconsole/kill_ring.py",
+    "Lib/site-packages/qtconsole/mainwindow.py",
+    "Lib/site-packages/qtconsole/manager.py",
+    "Lib/site-packages/qtconsole/pygments_highlighter.py",
+    "Lib/site-packages/qtconsole/qstringhelpers.py",
+    "Lib/site-packages/qtconsole/qtconsoleapp.py",
+    "Lib/site-packages/qtconsole/resources/icon/JupyterConsole.svg",
+    "Lib/site-packages/qtconsole/rich_ipython_widget.py",
+    "Lib/site-packages/qtconsole/rich_jupyter_widget.py",
+    "Lib/site-packages/qtconsole/rich_text.py",
+    "Lib/site-packages/qtconsole/styles.py",
+    "Lib/site-packages/qtconsole/svg.py",
+    "Lib/site-packages/qtconsole/tests/__init__.py",
+    "Lib/site-packages/qtconsole/tests/test_00_console_widget.py",
+    "Lib/site-packages/qtconsole/tests/test_ansi_code_processor.py",
+    "Lib/site-packages/qtconsole/tests/test_app.py",
+    "Lib/site-packages/qtconsole/tests/test_comms.py",
+    "Lib/site-packages/qtconsole/tests/test_completion_widget.py",
+    "Lib/site-packages/qtconsole/tests/test_frontend_widget.py",
+    "Lib/site-packages/qtconsole/tests/test_jupyter_widget.py",
+    "Lib/site-packages/qtconsole/tests/test_kill_ring.py",
+    "Lib/site-packages/qtconsole/tests/test_styles.py",
+    "Lib/site-packages/qtconsole/usage.py",
+    "Lib/site-packages/qtconsole/util.py",
+    "Lib/site-packages/qtconsole/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/__main__.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/_version.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/ansi_code_processor.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/base_frontend_mixin.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/bracket_matcher.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/call_tip_widget.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/client.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/comms.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/completion_html.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/completion_plain.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/completion_widget.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/console_widget.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/frontend_widget.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/history_console_widget.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/inprocess.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/ipython_widget.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/jupyter_widget.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/kernel_mixins.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/kill_ring.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/mainwindow.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/manager.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/pygments_highlighter.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/qstringhelpers.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/qtconsoleapp.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/rich_ipython_widget.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/rich_jupyter_widget.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/rich_text.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/styles.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/svg.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/tests/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/tests/__pycache__/test_00_console_widget.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/tests/__pycache__/test_ansi_code_processor.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/tests/__pycache__/test_app.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/tests/__pycache__/test_comms.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/tests/__pycache__/test_completion_widget.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/tests/__pycache__/test_frontend_widget.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/tests/__pycache__/test_jupyter_widget.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/tests/__pycache__/test_kill_ring.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/tests/__pycache__/test_styles.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/usage.cpython-39.pyc",
+    "Lib/site-packages/qtconsole/__pycache__/util.cpython-39.pyc",
+    "Scripts/jupyter-qtconsole-script.py",
+    "Scripts/jupyter-qtconsole.exe"
+  ],
+  "fn": "qtconsole-5.3.0-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "79fadcf0737d58f7b2f5f4b9d6f7f572",
+  "legacy_bz2_size": 92139,
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\qtconsole-5.3.0-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "9c6d7ae55d93a01ab264d43c790dd549",
+  "name": "qtconsole",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\qtconsole-5.3.0-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/__main__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/_version.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/ansi_code_processor.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/base_frontend_mixin.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/bracket_matcher.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/call_tip_widget.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/client.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/comms.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/completion_html.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/completion_plain.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/completion_widget.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/console_widget.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/frontend_widget.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/history_console_widget.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/inprocess.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/ipython_widget.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/jupyter_widget.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/kernel_mixins.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/kill_ring.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/mainwindow.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/manager.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/pygments_highlighter.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/qstringhelpers.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/qtconsoleapp.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/rich_ipython_widget.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/rich_jupyter_widget.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/rich_text.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/styles.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/svg.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/tests/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/tests/__pycache__/test_00_console_widget.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/tests/__pycache__/test_ansi_code_processor.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/tests/__pycache__/test_app.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/tests/__pycache__/test_comms.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/tests/__pycache__/test_completion_widget.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/tests/__pycache__/test_frontend_widget.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/tests/__pycache__/test_jupyter_widget.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/tests/__pycache__/test_kill_ring.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/tests/__pycache__/test_styles.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/usage.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/qtconsole/__pycache__/util.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Scripts/jupyter-qtconsole-script.py",
+        "path_type": "windows_python_entry_point_script"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "qtconsole==5.3.0=pyhd3eb1b0_0",
+  "sha256": "cd5b29bfd7577f6c18e49df3c5b9e10edfe816e766d6a4bc774ebc5cea1c6c81",
+  "size": 94864,
+  "subdir": "noarch",
+  "timestamp": 1649078941953,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/qtconsole-5.3.0-pyhd3eb1b0_0.conda",
+  "version": "5.3.0"
+}

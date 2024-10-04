@@ -1,0 +1,946 @@
+{
+  "build": "pyhd3eb1b0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [
+    "openssl !=1.1.1e"
+  ],
+  "depends": [
+    "click >=6.6",
+    "cloudpickle >=1.5.0",
+    "dask-core 2022.2.1.*",
+    "jinja2",
+    "msgpack-python >=0.6.0",
+    "packaging >=20.0",
+    "psutil >=5.0",
+    "python >=3.8",
+    "pyyaml",
+    "setuptools",
+    "sortedcontainers !=2.0.0,!=2.0.1",
+    "tblib >=1.6.0",
+    "toolz >=0.8.2",
+    "tornado >=6.0.3",
+    "zict >=0.1.3"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\distributed-2022.2.1-pyhd3eb1b0_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/distributed-2022.2.1.dist-info/AUTHORS.md",
+    "Lib/site-packages/distributed-2022.2.1.dist-info/INSTALLER",
+    "Lib/site-packages/distributed-2022.2.1.dist-info/LICENSE.txt",
+    "Lib/site-packages/distributed-2022.2.1.dist-info/METADATA",
+    "Lib/site-packages/distributed-2022.2.1.dist-info/RECORD",
+    "Lib/site-packages/distributed-2022.2.1.dist-info/REQUESTED",
+    "Lib/site-packages/distributed-2022.2.1.dist-info/WHEEL",
+    "Lib/site-packages/distributed-2022.2.1.dist-info/direct_url.json",
+    "Lib/site-packages/distributed-2022.2.1.dist-info/entry_points.txt",
+    "Lib/site-packages/distributed-2022.2.1.dist-info/top_level.txt",
+    "Lib/site-packages/distributed/__init__.py",
+    "Lib/site-packages/distributed/_concurrent_futures_thread.py",
+    "Lib/site-packages/distributed/_ipython_utils.py",
+    "Lib/site-packages/distributed/_version.py",
+    "Lib/site-packages/distributed/active_memory_manager.py",
+    "Lib/site-packages/distributed/actor.py",
+    "Lib/site-packages/distributed/asyncio.py",
+    "Lib/site-packages/distributed/batched.py",
+    "Lib/site-packages/distributed/bokeh.py",
+    "Lib/site-packages/distributed/cfexecutor.py",
+    "Lib/site-packages/distributed/cli/__init__.py",
+    "Lib/site-packages/distributed/cli/dask_scheduler.py",
+    "Lib/site-packages/distributed/cli/dask_spec.py",
+    "Lib/site-packages/distributed/cli/dask_ssh.py",
+    "Lib/site-packages/distributed/cli/dask_worker.py",
+    "Lib/site-packages/distributed/cli/utils.py",
+    "Lib/site-packages/distributed/client.py",
+    "Lib/site-packages/distributed/comm/__init__.py",
+    "Lib/site-packages/distributed/comm/addressing.py",
+    "Lib/site-packages/distributed/comm/asyncio_tcp.py",
+    "Lib/site-packages/distributed/comm/core.py",
+    "Lib/site-packages/distributed/comm/inproc.py",
+    "Lib/site-packages/distributed/comm/registry.py",
+    "Lib/site-packages/distributed/comm/tcp.py",
+    "Lib/site-packages/distributed/comm/ucx.py",
+    "Lib/site-packages/distributed/comm/utils.py",
+    "Lib/site-packages/distributed/comm/ws.py",
+    "Lib/site-packages/distributed/compatibility.py",
+    "Lib/site-packages/distributed/config.py",
+    "Lib/site-packages/distributed/core.py",
+    "Lib/site-packages/distributed/counter.py",
+    "Lib/site-packages/distributed/dashboard/__init__.py",
+    "Lib/site-packages/distributed/dashboard/components/__init__.py",
+    "Lib/site-packages/distributed/dashboard/components/nvml.py",
+    "Lib/site-packages/distributed/dashboard/components/scheduler.py",
+    "Lib/site-packages/distributed/dashboard/components/shared.py",
+    "Lib/site-packages/distributed/dashboard/components/worker.py",
+    "Lib/site-packages/distributed/dashboard/core.py",
+    "Lib/site-packages/distributed/dashboard/export_tool.js",
+    "Lib/site-packages/distributed/dashboard/export_tool.py",
+    "Lib/site-packages/distributed/dashboard/scheduler.py",
+    "Lib/site-packages/distributed/dashboard/templates/performance_report.html",
+    "Lib/site-packages/distributed/dashboard/theme.yaml",
+    "Lib/site-packages/distributed/dashboard/utils.py",
+    "Lib/site-packages/distributed/dashboard/worker.py",
+    "Lib/site-packages/distributed/deploy/__init__.py",
+    "Lib/site-packages/distributed/deploy/adaptive.py",
+    "Lib/site-packages/distributed/deploy/adaptive_core.py",
+    "Lib/site-packages/distributed/deploy/cluster.py",
+    "Lib/site-packages/distributed/deploy/local.py",
+    "Lib/site-packages/distributed/deploy/old_ssh.py",
+    "Lib/site-packages/distributed/deploy/spec.py",
+    "Lib/site-packages/distributed/deploy/ssh.py",
+    "Lib/site-packages/distributed/deploy/utils.py",
+    "Lib/site-packages/distributed/deploy/utils_test.py",
+    "Lib/site-packages/distributed/diagnostics/__init__.py",
+    "Lib/site-packages/distributed/diagnostics/eventstream.py",
+    "Lib/site-packages/distributed/diagnostics/graph_layout.py",
+    "Lib/site-packages/distributed/diagnostics/memory_sampler.py",
+    "Lib/site-packages/distributed/diagnostics/nvml.py",
+    "Lib/site-packages/distributed/diagnostics/plugin.py",
+    "Lib/site-packages/distributed/diagnostics/progress.py",
+    "Lib/site-packages/distributed/diagnostics/progress_stream.py",
+    "Lib/site-packages/distributed/diagnostics/progressbar.py",
+    "Lib/site-packages/distributed/diagnostics/task_stream.py",
+    "Lib/site-packages/distributed/diagnostics/websocket.py",
+    "Lib/site-packages/distributed/diskutils.py",
+    "Lib/site-packages/distributed/distributed-schema.yaml",
+    "Lib/site-packages/distributed/distributed.yaml",
+    "Lib/site-packages/distributed/event.py",
+    "Lib/site-packages/distributed/http/__init__.py",
+    "Lib/site-packages/distributed/http/health.py",
+    "Lib/site-packages/distributed/http/prometheus.py",
+    "Lib/site-packages/distributed/http/proxy.py",
+    "Lib/site-packages/distributed/http/routing.py",
+    "Lib/site-packages/distributed/http/scheduler/__init__.py",
+    "Lib/site-packages/distributed/http/scheduler/info.py",
+    "Lib/site-packages/distributed/http/scheduler/json.py",
+    "Lib/site-packages/distributed/http/scheduler/missing_bokeh.py",
+    "Lib/site-packages/distributed/http/scheduler/prometheus/__init__.py",
+    "Lib/site-packages/distributed/http/scheduler/prometheus/core.py",
+    "Lib/site-packages/distributed/http/scheduler/prometheus/semaphore.py",
+    "Lib/site-packages/distributed/http/static/css/base.css",
+    "Lib/site-packages/distributed/http/static/css/gpu.css",
+    "Lib/site-packages/distributed/http/static/css/individual-cluster-map.css",
+    "Lib/site-packages/distributed/http/static/css/status.css",
+    "Lib/site-packages/distributed/http/static/images/dask-logo.svg",
+    "Lib/site-packages/distributed/http/static/images/fa-bars.svg",
+    "Lib/site-packages/distributed/http/static/images/favicon.ico",
+    "Lib/site-packages/distributed/http/static/images/numpy.png",
+    "Lib/site-packages/distributed/http/static/images/pandas.png",
+    "Lib/site-packages/distributed/http/static/images/python.png",
+    "Lib/site-packages/distributed/http/static/individual-cluster-map.html",
+    "Lib/site-packages/distributed/http/static/js/anime.min.js",
+    "Lib/site-packages/distributed/http/static/js/individual-cluster-map.js",
+    "Lib/site-packages/distributed/http/static/js/reconnecting-websocket.min.js",
+    "Lib/site-packages/distributed/http/statics.py",
+    "Lib/site-packages/distributed/http/templates/base.html",
+    "Lib/site-packages/distributed/http/templates/call-stack.html",
+    "Lib/site-packages/distributed/http/templates/gpu.html",
+    "Lib/site-packages/distributed/http/templates/json-index.html",
+    "Lib/site-packages/distributed/http/templates/logs.html",
+    "Lib/site-packages/distributed/http/templates/main.html",
+    "Lib/site-packages/distributed/http/templates/simple.html",
+    "Lib/site-packages/distributed/http/templates/status.html",
+    "Lib/site-packages/distributed/http/templates/task.html",
+    "Lib/site-packages/distributed/http/templates/worker-table.html",
+    "Lib/site-packages/distributed/http/templates/worker.html",
+    "Lib/site-packages/distributed/http/templates/workers.html",
+    "Lib/site-packages/distributed/http/utils.py",
+    "Lib/site-packages/distributed/http/worker/__init__.py",
+    "Lib/site-packages/distributed/http/worker/prometheus/__init__.py",
+    "Lib/site-packages/distributed/http/worker/prometheus/core.py",
+    "Lib/site-packages/distributed/lock.py",
+    "Lib/site-packages/distributed/locket.py",
+    "Lib/site-packages/distributed/metrics.py",
+    "Lib/site-packages/distributed/multi_lock.py",
+    "Lib/site-packages/distributed/nanny.py",
+    "Lib/site-packages/distributed/node.py",
+    "Lib/site-packages/distributed/objects.py",
+    "Lib/site-packages/distributed/preloading.py",
+    "Lib/site-packages/distributed/process.py",
+    "Lib/site-packages/distributed/proctitle.py",
+    "Lib/site-packages/distributed/profile.py",
+    "Lib/site-packages/distributed/protocol/__init__.py",
+    "Lib/site-packages/distributed/protocol/arrow.py",
+    "Lib/site-packages/distributed/protocol/compression.py",
+    "Lib/site-packages/distributed/protocol/core.py",
+    "Lib/site-packages/distributed/protocol/cuda.py",
+    "Lib/site-packages/distributed/protocol/cupy.py",
+    "Lib/site-packages/distributed/protocol/h5py.py",
+    "Lib/site-packages/distributed/protocol/keras.py",
+    "Lib/site-packages/distributed/protocol/netcdf4.py",
+    "Lib/site-packages/distributed/protocol/numba.py",
+    "Lib/site-packages/distributed/protocol/numpy.py",
+    "Lib/site-packages/distributed/protocol/pickle.py",
+    "Lib/site-packages/distributed/protocol/rmm.py",
+    "Lib/site-packages/distributed/protocol/scipy.py",
+    "Lib/site-packages/distributed/protocol/serialize.py",
+    "Lib/site-packages/distributed/protocol/sparse.py",
+    "Lib/site-packages/distributed/protocol/torch.py",
+    "Lib/site-packages/distributed/protocol/utils.py",
+    "Lib/site-packages/distributed/publish.py",
+    "Lib/site-packages/distributed/pubsub.py",
+    "Lib/site-packages/distributed/queues.py",
+    "Lib/site-packages/distributed/recreate_tasks.py",
+    "Lib/site-packages/distributed/scheduler.py",
+    "Lib/site-packages/distributed/security.py",
+    "Lib/site-packages/distributed/semaphore.py",
+    "Lib/site-packages/distributed/shuffle/__init__.py",
+    "Lib/site-packages/distributed/shuffle/shuffle.py",
+    "Lib/site-packages/distributed/shuffle/shuffle_extension.py",
+    "Lib/site-packages/distributed/sizeof.py",
+    "Lib/site-packages/distributed/spill.py",
+    "Lib/site-packages/distributed/stealing.py",
+    "Lib/site-packages/distributed/system.py",
+    "Lib/site-packages/distributed/system_monitor.py",
+    "Lib/site-packages/distributed/threadpoolexecutor.py",
+    "Lib/site-packages/distributed/utils.py",
+    "Lib/site-packages/distributed/utils_comm.py",
+    "Lib/site-packages/distributed/utils_perf.py",
+    "Lib/site-packages/distributed/utils_test.py",
+    "Lib/site-packages/distributed/variable.py",
+    "Lib/site-packages/distributed/versions.py",
+    "Lib/site-packages/distributed/widgets/__init__.py",
+    "Lib/site-packages/distributed/widgets/templates/client.html.j2",
+    "Lib/site-packages/distributed/widgets/templates/cluster.html.j2",
+    "Lib/site-packages/distributed/widgets/templates/computation.html.j2",
+    "Lib/site-packages/distributed/widgets/templates/future.html.j2",
+    "Lib/site-packages/distributed/widgets/templates/has_what.html.j2",
+    "Lib/site-packages/distributed/widgets/templates/local_cluster.html.j2",
+    "Lib/site-packages/distributed/widgets/templates/log.html.j2",
+    "Lib/site-packages/distributed/widgets/templates/logs.html.j2",
+    "Lib/site-packages/distributed/widgets/templates/process_interface.html.j2",
+    "Lib/site-packages/distributed/widgets/templates/scheduler.html.j2",
+    "Lib/site-packages/distributed/widgets/templates/scheduler_info.html.j2",
+    "Lib/site-packages/distributed/widgets/templates/security.html.j2",
+    "Lib/site-packages/distributed/widgets/templates/task_state.html.j2",
+    "Lib/site-packages/distributed/widgets/templates/who_has.html.j2",
+    "Lib/site-packages/distributed/widgets/templates/worker_state.html.j2",
+    "Lib/site-packages/distributed/worker.py",
+    "Lib/site-packages/distributed/worker_client.py",
+    "Lib/site-packages/distributed/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/_concurrent_futures_thread.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/_ipython_utils.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/_version.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/active_memory_manager.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/actor.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/asyncio.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/batched.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/bokeh.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/cfexecutor.cpython-39.pyc",
+    "Lib/site-packages/distributed/cli/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/cli/__pycache__/dask_scheduler.cpython-39.pyc",
+    "Lib/site-packages/distributed/cli/__pycache__/dask_spec.cpython-39.pyc",
+    "Lib/site-packages/distributed/cli/__pycache__/dask_ssh.cpython-39.pyc",
+    "Lib/site-packages/distributed/cli/__pycache__/dask_worker.cpython-39.pyc",
+    "Lib/site-packages/distributed/cli/__pycache__/utils.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/client.cpython-39.pyc",
+    "Lib/site-packages/distributed/comm/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/comm/__pycache__/addressing.cpython-39.pyc",
+    "Lib/site-packages/distributed/comm/__pycache__/asyncio_tcp.cpython-39.pyc",
+    "Lib/site-packages/distributed/comm/__pycache__/core.cpython-39.pyc",
+    "Lib/site-packages/distributed/comm/__pycache__/inproc.cpython-39.pyc",
+    "Lib/site-packages/distributed/comm/__pycache__/registry.cpython-39.pyc",
+    "Lib/site-packages/distributed/comm/__pycache__/tcp.cpython-39.pyc",
+    "Lib/site-packages/distributed/comm/__pycache__/ucx.cpython-39.pyc",
+    "Lib/site-packages/distributed/comm/__pycache__/utils.cpython-39.pyc",
+    "Lib/site-packages/distributed/comm/__pycache__/ws.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/compatibility.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/config.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/core.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/counter.cpython-39.pyc",
+    "Lib/site-packages/distributed/dashboard/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/dashboard/components/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/dashboard/components/__pycache__/nvml.cpython-39.pyc",
+    "Lib/site-packages/distributed/dashboard/components/__pycache__/scheduler.cpython-39.pyc",
+    "Lib/site-packages/distributed/dashboard/components/__pycache__/shared.cpython-39.pyc",
+    "Lib/site-packages/distributed/dashboard/components/__pycache__/worker.cpython-39.pyc",
+    "Lib/site-packages/distributed/dashboard/__pycache__/core.cpython-39.pyc",
+    "Lib/site-packages/distributed/dashboard/__pycache__/export_tool.cpython-39.pyc",
+    "Lib/site-packages/distributed/dashboard/__pycache__/scheduler.cpython-39.pyc",
+    "Lib/site-packages/distributed/dashboard/__pycache__/utils.cpython-39.pyc",
+    "Lib/site-packages/distributed/dashboard/__pycache__/worker.cpython-39.pyc",
+    "Lib/site-packages/distributed/deploy/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/deploy/__pycache__/adaptive.cpython-39.pyc",
+    "Lib/site-packages/distributed/deploy/__pycache__/adaptive_core.cpython-39.pyc",
+    "Lib/site-packages/distributed/deploy/__pycache__/cluster.cpython-39.pyc",
+    "Lib/site-packages/distributed/deploy/__pycache__/local.cpython-39.pyc",
+    "Lib/site-packages/distributed/deploy/__pycache__/old_ssh.cpython-39.pyc",
+    "Lib/site-packages/distributed/deploy/__pycache__/spec.cpython-39.pyc",
+    "Lib/site-packages/distributed/deploy/__pycache__/ssh.cpython-39.pyc",
+    "Lib/site-packages/distributed/deploy/__pycache__/utils.cpython-39.pyc",
+    "Lib/site-packages/distributed/deploy/__pycache__/utils_test.cpython-39.pyc",
+    "Lib/site-packages/distributed/diagnostics/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/diagnostics/__pycache__/eventstream.cpython-39.pyc",
+    "Lib/site-packages/distributed/diagnostics/__pycache__/graph_layout.cpython-39.pyc",
+    "Lib/site-packages/distributed/diagnostics/__pycache__/memory_sampler.cpython-39.pyc",
+    "Lib/site-packages/distributed/diagnostics/__pycache__/nvml.cpython-39.pyc",
+    "Lib/site-packages/distributed/diagnostics/__pycache__/plugin.cpython-39.pyc",
+    "Lib/site-packages/distributed/diagnostics/__pycache__/progress.cpython-39.pyc",
+    "Lib/site-packages/distributed/diagnostics/__pycache__/progress_stream.cpython-39.pyc",
+    "Lib/site-packages/distributed/diagnostics/__pycache__/progressbar.cpython-39.pyc",
+    "Lib/site-packages/distributed/diagnostics/__pycache__/task_stream.cpython-39.pyc",
+    "Lib/site-packages/distributed/diagnostics/__pycache__/websocket.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/diskutils.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/event.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/__pycache__/health.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/__pycache__/prometheus.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/__pycache__/proxy.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/__pycache__/routing.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/scheduler/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/scheduler/__pycache__/info.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/scheduler/__pycache__/json.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/scheduler/__pycache__/missing_bokeh.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/scheduler/prometheus/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/scheduler/prometheus/__pycache__/core.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/scheduler/prometheus/__pycache__/semaphore.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/__pycache__/statics.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/__pycache__/utils.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/worker/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/worker/prometheus/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/http/worker/prometheus/__pycache__/core.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/lock.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/locket.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/metrics.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/multi_lock.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/nanny.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/node.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/objects.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/preloading.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/process.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/proctitle.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/profile.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/arrow.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/compression.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/core.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/cuda.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/cupy.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/h5py.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/keras.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/netcdf4.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/numba.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/numpy.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/pickle.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/rmm.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/scipy.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/serialize.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/sparse.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/torch.cpython-39.pyc",
+    "Lib/site-packages/distributed/protocol/__pycache__/utils.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/publish.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/pubsub.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/queues.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/recreate_tasks.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/scheduler.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/security.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/semaphore.cpython-39.pyc",
+    "Lib/site-packages/distributed/shuffle/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/shuffle/__pycache__/shuffle.cpython-39.pyc",
+    "Lib/site-packages/distributed/shuffle/__pycache__/shuffle_extension.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/sizeof.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/spill.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/stealing.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/system.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/system_monitor.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/threadpoolexecutor.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/utils.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/utils_comm.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/utils_perf.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/utils_test.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/variable.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/versions.cpython-39.pyc",
+    "Lib/site-packages/distributed/widgets/__pycache__/__init__.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/worker.cpython-39.pyc",
+    "Lib/site-packages/distributed/__pycache__/worker_client.cpython-39.pyc",
+    "Scripts/dask-scheduler-script.py",
+    "Scripts/dask-ssh-script.py",
+    "Scripts/dask-worker-script.py",
+    "Scripts/dask-scheduler.exe",
+    "Scripts/dask-ssh.exe",
+    "Scripts/dask-worker.exe"
+  ],
+  "fn": "distributed-2022.2.1-pyhd3eb1b0_0.conda",
+  "legacy_bz2_md5": "4169290efcbdbd4361a2be491f4ada28",
+  "legacy_bz2_size": 721409,
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\distributed-2022.2.1-pyhd3eb1b0_0",
+    "type": 1
+  },
+  "md5": "c1018a9083ffb9d2321aa94b8cb4f85e",
+  "name": "distributed",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\distributed-2022.2.1-pyhd3eb1b0_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/_concurrent_futures_thread.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/_ipython_utils.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/_version.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/active_memory_manager.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/actor.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/asyncio.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/batched.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/bokeh.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/cfexecutor.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/cli/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/cli/__pycache__/dask_scheduler.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/cli/__pycache__/dask_spec.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/cli/__pycache__/dask_ssh.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/cli/__pycache__/dask_worker.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/cli/__pycache__/utils.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/client.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/comm/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/comm/__pycache__/addressing.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/comm/__pycache__/asyncio_tcp.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/comm/__pycache__/core.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/comm/__pycache__/inproc.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/comm/__pycache__/registry.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/comm/__pycache__/tcp.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/comm/__pycache__/ucx.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/comm/__pycache__/utils.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/comm/__pycache__/ws.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/compatibility.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/config.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/core.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/counter.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/dashboard/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/dashboard/components/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/dashboard/components/__pycache__/nvml.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/dashboard/components/__pycache__/scheduler.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/dashboard/components/__pycache__/shared.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/dashboard/components/__pycache__/worker.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/dashboard/__pycache__/core.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/dashboard/__pycache__/export_tool.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/dashboard/__pycache__/scheduler.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/dashboard/__pycache__/utils.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/dashboard/__pycache__/worker.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/deploy/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/deploy/__pycache__/adaptive.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/deploy/__pycache__/adaptive_core.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/deploy/__pycache__/cluster.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/deploy/__pycache__/local.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/deploy/__pycache__/old_ssh.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/deploy/__pycache__/spec.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/deploy/__pycache__/ssh.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/deploy/__pycache__/utils.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/deploy/__pycache__/utils_test.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/diagnostics/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/diagnostics/__pycache__/eventstream.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/diagnostics/__pycache__/graph_layout.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/diagnostics/__pycache__/memory_sampler.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/diagnostics/__pycache__/nvml.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/diagnostics/__pycache__/plugin.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/diagnostics/__pycache__/progress.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/diagnostics/__pycache__/progress_stream.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/diagnostics/__pycache__/progressbar.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/diagnostics/__pycache__/task_stream.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/diagnostics/__pycache__/websocket.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/diskutils.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/event.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/__pycache__/health.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/__pycache__/prometheus.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/__pycache__/proxy.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/__pycache__/routing.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/scheduler/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/scheduler/__pycache__/info.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/scheduler/__pycache__/json.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/scheduler/__pycache__/missing_bokeh.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/scheduler/prometheus/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/scheduler/prometheus/__pycache__/core.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/scheduler/prometheus/__pycache__/semaphore.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/__pycache__/statics.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/__pycache__/utils.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/worker/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/worker/prometheus/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/http/worker/prometheus/__pycache__/core.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/lock.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/locket.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/metrics.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/multi_lock.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/nanny.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/node.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/objects.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/preloading.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/process.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/proctitle.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/profile.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/arrow.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/compression.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/core.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/cuda.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/cupy.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/h5py.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/keras.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/netcdf4.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/numba.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/numpy.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/pickle.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/rmm.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/scipy.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/serialize.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/sparse.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/torch.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/protocol/__pycache__/utils.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/publish.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/pubsub.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/queues.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/recreate_tasks.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/scheduler.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/security.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/semaphore.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/shuffle/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/shuffle/__pycache__/shuffle.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/shuffle/__pycache__/shuffle_extension.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/sizeof.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/spill.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/stealing.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/system.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/system_monitor.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/threadpoolexecutor.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/utils.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/utils_comm.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/utils_perf.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/utils_test.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/variable.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/versions.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/widgets/__pycache__/__init__.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/worker.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/distributed/__pycache__/worker_client.cpython-39.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Scripts/dask-scheduler-script.py",
+        "path_type": "windows_python_entry_point_script"
+      },
+      {
+        "_path": "Scripts/dask-ssh-script.py",
+        "path_type": "windows_python_entry_point_script"
+      },
+      {
+        "_path": "Scripts/dask-worker-script.py",
+        "path_type": "windows_python_entry_point_script"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "distributed==2022.2.1=pyhd3eb1b0_0",
+  "sha256": "32438cd19360261d383a0a8b2d2c98ef35a9f2e73bdd9e4133af2e42f13a1297",
+  "size": 675326,
+  "subdir": "noarch",
+  "timestamp": 1647271989210,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/distributed-2022.2.1-pyhd3eb1b0_0.conda",
+  "version": "2022.2.1"
+}

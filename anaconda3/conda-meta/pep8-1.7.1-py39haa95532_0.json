@@ -1,0 +1,47 @@
+{
+  "build": "py39haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.9,<3.10.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\staaf\\anaconda3\\pkgs\\pep8-1.7.1-py39haa95532_0",
+  "features": "",
+  "files": [
+    "Lib/site-packages/__pycache__/pep8.cpython-39.pyc",
+    "Lib/site-packages/pep8-1.7.1-py3.9.egg-info/PKG-INFO",
+    "Lib/site-packages/pep8-1.7.1-py3.9.egg-info/SOURCES.txt",
+    "Lib/site-packages/pep8-1.7.1-py3.9.egg-info/dependency_links.txt",
+    "Lib/site-packages/pep8-1.7.1-py3.9.egg-info/entry_points.txt",
+    "Lib/site-packages/pep8-1.7.1-py3.9.egg-info/namespace_packages.txt",
+    "Lib/site-packages/pep8-1.7.1-py3.9.egg-info/not-zip-safe",
+    "Lib/site-packages/pep8-1.7.1-py3.9.egg-info/top_level.txt",
+    "Lib/site-packages/pep8.py",
+    "Scripts/pep8-script.py",
+    "Scripts/pep8.exe"
+  ],
+  "fn": "pep8-1.7.1-py39haa95532_0.conda",
+  "legacy_bz2_md5": "c322c8be9fcda3daff36e98d1c2b9ec4",
+  "legacy_bz2_size": 73510,
+  "license": "MIT",
+  "link": {
+    "source": "C:\\Users\\staaf\\anaconda3\\pkgs\\pep8-1.7.1-py39haa95532_0",
+    "type": 1
+  },
+  "md5": "7e155996509b4353d89283e1d1d2a115",
+  "name": "pep8",
+  "package_tarball_full_path": "C:\\Users\\staaf\\anaconda3\\pkgs\\pep8-1.7.1-py39haa95532_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "pep8==1.7.1=py39haa95532_0",
+  "sha256": "8ae9e8c39e220c511d7dae209c1bfe876cb478a4f5663a82bd7832487a7164b4",
+  "size": 72634,
+  "subdir": "win-64",
+  "timestamp": 1607574102308,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/pep8-1.7.1-py39haa95532_0.conda",
+  "version": "1.7.1"
+}
